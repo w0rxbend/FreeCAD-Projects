@@ -150,7 +150,7 @@ def plate_windows() -> list[Sketch]:
     """Weight out of the body where no bolt and no shell needs it; nobody sees them."""
     return [
         soften(rect(-9.0, -9.0, 9.0, 9.0), 3.0),  # inside the stack
-        slot((0.0, 24.0), (0.0, 31.0), 12.0),
+        slot((0.0, 24.0), (0.0, 27.0), 8.0),
         slot((0.0, -36.0), (0.0, -54.0), 10.0),  # under the VTX's tray: air to its fan
         slot((14.5, -7.0), (14.5, 7.0), 6.0),
         slot((-14.5, -7.0), (-14.5, 7.0), 6.0),
@@ -162,7 +162,7 @@ def plate() -> Plate:
     face = outline()
     for xy in sorted(set(stack_holes()) | set(P.STANDOFFS)):
         face -= disc(xy, P.D_M3)
-    for xy in vtx_holes() + list(P.CRADLE_HOLES):
+    for xy in vtx_holes() + list(P.CRADLE_HOLES) + list(P.CAP_HOLES):
         face -= disc(xy, P.D_M2)
     for q in P.QUADS:
         face -= disc(P.MOTORS[q], P.MOTOR_BORE)

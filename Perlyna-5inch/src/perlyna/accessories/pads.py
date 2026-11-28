@@ -17,7 +17,7 @@ def build() -> list[Accessory]:
     pad = prism(face, P.Z_FOOT, 0.0)
     for xy in GEO.stack_holes() + list(P.STANDOFFS):
         pad = pad - prism(disc(xy, HEAD_M3), -POCKET, 1)
-    for xy in GEO.vtx_holes() + list(P.CRADLE_HOLES):
+    for xy in GEO.vtx_holes() + list(P.CRADLE_HOLES) + list(P.CAP_HOLES):
         pad = pad - prism(disc(xy, HEAD_M2), -POCKET, 1)
     bw, bl, _bh = G.BATTERY
     # the mat: the battery's footprint on the deck, less the strap's slots; it covers the deck's screws

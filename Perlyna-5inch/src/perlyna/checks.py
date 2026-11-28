@@ -103,6 +103,7 @@ def frame_checks() -> list[Row]:
         "Rush Tank Max Solo in the tail": gear["vtx"][0],
         f"camera {G.TILT[0]:g}-{G.TILT[1]:g} deg": G.camera_sweep(),
         "battery on the deck": gear["battery"][0],
+        "the ESC's big capacitor": gear["capacitor"][0],
     }
     for label, probe in probes.items():
         inside = {n: round(v, 2) for n, p in parts.items() if (v := overlap(p, probe)) > EPS}

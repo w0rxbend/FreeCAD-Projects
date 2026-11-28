@@ -6,7 +6,7 @@ from functools import lru_cache
 from perlyna.accessories.base import Accessory, check  # noqa: F401
 from perlyna.checks import overlap
 
-MODULES = ("shells", "camera_cradle", "pads", "antennas")
+MODULES = ("shells", "camera_cradle", "pads", "antennas", "cap_cradle")
 
 
 @lru_cache(maxsize=1)

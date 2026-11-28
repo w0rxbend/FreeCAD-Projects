@@ -21,6 +21,15 @@ VTX_Z = P.T_PLATE + 1.5
 BATTERY = (35.0, 75.0, 35.0)  # 6S 1100-1300 mAh
 BATTERY_Y = P.STRAP_Y
 PAD_T = 1.6
+CAP = (13.0, 27.0, 31.0)  # the ESC's low-ESR capacitor (1000 uF 35 V / 680 uF 50 V, 12.5 x 25): d, length, y
+CAP_Z = P.T_PLATE + 1.5  # it lies across the frame in front of the stack, in its cradle
+
+
+def capacitor() -> Part:
+    d, length, y = CAP
+    return Pos(0, y, CAP_Z + d / 2) * Cylinder(d / 2, length, rotation=(0, 90, 0))
+
+
 CAMERA = (
     19.0,
     5.0,
@@ -98,6 +107,7 @@ def build() -> dict[str, tuple[Part, str, float]]:
         "rx": (_board(RX, RX_Z, RX_Y), "pcb", 1.0),
         "vtx": (_board(VTX, VTX_Z, P.VTX_Y), "pcb", 1.0),
         "camera": (camera(), "camera", 1.0),
+        "capacitor": (capacitor(), "battery", 1.0),
         "battery": (battery(), "battery", 1.0),
     }
     for q, xy in P.MOTORS.items():
