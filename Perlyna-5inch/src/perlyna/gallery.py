@@ -22,8 +22,20 @@ def _frame(explode: float = 0.0) -> list[Item]:
     return items
 
 
-LIFT = {"shell_top": 1.6, "rx_tube": 1.6, "vtx_tray": 0.6, "sleeve_top": 1.0, "pod_top": 1.0, "battery_pad": 2.6, "camera_cradle": 0.6,
-        "shell_belly": -1.6, "sleeve_bottom": -1.0, "pod_foot": -1.0, "belly_pad": -2.6}  # fmt: skip
+LIFT = {
+    "shell_top": 1.6,
+    "rx_tube": 1.6,
+    "vtx_tray": 0.6,
+    "cap_cradle": 0.6,
+    "sleeve_top": 1.0,
+    "pod_top": 1.0,
+    "battery_pad": 2.6,
+    "camera_cradle": 0.6,
+    "shell_belly": -1.6,
+    "sleeve_bottom": -1.0,
+    "pod_foot": -1.0,
+    "belly_pad": -2.6,
+}
 
 
 def _accessories(explode: float = 0.0, faded: bool = False) -> list[Item]:
