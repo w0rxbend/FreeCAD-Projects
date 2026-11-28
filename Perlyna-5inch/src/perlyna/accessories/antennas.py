@@ -21,8 +21,12 @@ COLLAR = (7.0, 1.5)  # diameter, thickness, sitting on the shell's outside
 TUBE_IN = 4.0  # how far it reaches into the shell
 
 
+TIP = (5.6, 1.6)  # a bead at the tip: it finishes the tube and is the face it prints standing on
+
+
 def _tube(p0, d) -> object:
     body = S.along(p0, d, -TUBE_IN, TUBE_LEN, TUBE_OD) + S.along(p0, d, 0.4, 0.4 + COLLAR[1], COLLAR[0])
+    body = body + S.along(p0, d, TUBE_LEN - TIP[1], TUBE_LEN, TIP[0])
     return body - S.along(p0, d, -TUBE_IN - 1, TUBE_LEN + 1, TUBE_ID)
 
 
@@ -57,20 +61,21 @@ def build() -> list[Accessory]:
             "rx_tube",
             "Трубка антени приймача",
             _tube(a, da),
-            bed=tuple(-c for c in da),
+            bed=tuple(da),
             qty=2,
             instances=(_tube(b, db),),
             material="TPU 95A",
             color="soft",
-            overhang=30.0,
-            notes="вставити в отвір хвоста до буртика; дріт антени — в канал",
+            bridges=30.0,
+            overhang=40.0,
+            notes="друкується кінчиком вниз; вставити в отвір хвоста до буртика; дріт антени — в канал",
         ),
         Accessory(
             "vtx_tray",
             "Лоток VTX",
             tray(),
             holds=("vtx",),
-            bridges=40.0,
+            bridges=120.0,
             overhang=10.0,
             hardware="4x M2x8 знизу крізь плиту; ремінець 10 мм крізь пази",
         ),

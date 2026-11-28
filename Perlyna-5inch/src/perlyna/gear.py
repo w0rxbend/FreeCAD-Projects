@@ -20,7 +20,7 @@ VTX = (25.0, 41.0, 12.0)  # Rush Tank Max Solo (40 x 24 x 10.5 listed) with its 
 VTX_Z = P.T_PLATE + 1.5
 BATTERY = (35.0, 75.0, 35.0)  # 6S 1100-1300 mAh
 BATTERY_Y = P.STRAP_Y
-PAD_T = 1.6
+PAD_T = 2.8  # thick enough to cover the deck screws: 1.7 mm pockets, 1.1 mm of mat over them
 CAP = (13.0, 27.0, 31.0)  # the ESC's low-ESR capacitor (1000 uF 35 V / 680 uF 50 V, 12.5 x 25): d, length, y
 CAP_Z = P.T_PLATE + 1.5  # it lies across the frame in front of the stack, in its cradle
 

@@ -96,15 +96,15 @@ D_M2 = 2.2
 VTX_Y = -46.0  # the Rush Tank Max Solo lies lengthwise in the tail, its MMCX towards the SMA
 VTX_TRAY_HOLES = [(11.5, -29.0), (-11.5, -29.0), (8.5, -63.0), (-8.5, -63.0)]  # its printed tray, M2
 CRADLE_HOLES = [(6.0, 45.0), (-6.0, 45.0)]  # the camera cradle, M2
-CAP_HOLES = [(sx * 5.5, 31.0 + sy * 3.6) for sx in (1, -1) for sy in (1, -1)]  # its cradle, M2, under the walls
+CAP_HOLES = [(sx * 5.5, 31.0 + sy * 6.0) for sx in (1, -1) for sy in (1, -1)]  # its cradle, M2, under the walls
 
 # --- deck ----------------------------------------------------------------------------------------
 DECK_INSET = 1.8  # the deck is the top shell's flat, this far in (GAP + the rebate's wall)
 DECK_MIN = 8.0  # half width below which the deck stops: the shell closes over nose and tail
 DECK_Y1 = 40.0  # and it stops short of the camera's sweep
 STRAP_X = 15.0
-STRAP = (24.0, 2.6)  # slot length, width
-STRAP_Y = -5.0
+STRAP = (14.0, 2.6)  # slot length, width: a 12 mm strap, clear of the deck's screws
+STRAP_Y = -3.0
 
 # --- shells --------------------------------------------------------------------------------------
 GAP = 0.3  # shell to carbon

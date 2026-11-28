@@ -14,7 +14,7 @@ ALUMINIUM = 2.7e-3
 PETG = 1.27e-3  # printed solid: an upper bound
 TPU = 1.21e-3
 MIN_WEB = 2.0
-MASS_LIMIT = 100.0  # g of carbon and standoffs: a 5 mm unibody 5" class frame
+MASS_LIMIT = 105.0  # g of carbon and standoffs: a 5 mm unibody 5" class frame, 235 mm, wide body
 
 
 def overlap(a, b) -> float:

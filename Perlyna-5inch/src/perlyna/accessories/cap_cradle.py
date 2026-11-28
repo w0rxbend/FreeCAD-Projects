@@ -7,7 +7,7 @@ from perlyna import params as P
 from perlyna.accessories.base import Accessory, box, cyl
 
 LENGTH = 16.0
-W = 10.0  # along y
+W = 17.0  # along y: it holds the capacitor's lower half, 2 mm of wall each side
 D_PILOT = 1.8
 
 
@@ -25,7 +25,7 @@ def build() -> list[Accessory]:
             "Ложемент конденсатора",
             part,
             holds=("capacitor",),
-            bridges=20.0,
+            bridges=50.0,
             overhang=60.0,
             hardware="4x M2x6 знизу крізь плиту; стяжка 2.5 мм",
         )

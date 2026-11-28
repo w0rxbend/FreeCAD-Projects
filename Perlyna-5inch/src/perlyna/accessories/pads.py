@@ -28,7 +28,7 @@ def build() -> list[Accessory]:
                                    sx * P.STRAP_X + w / 2 + 0.6, P.STRAP_Y + length / 2 + 0.6)  # fmt: skip
     grip = prism(region, P.Z_FLAT, P.Z_FLAT + G.PAD_T)
     for xy in P.STANDOFFS:  # pockets underneath for the deck screws' heads
-        grip = grip - prism(disc(xy, HEAD_M3), P.Z_FLAT - 1, P.Z_FLAT + 1.0)
+        grip = grip - prism(disc(xy, HEAD_M3), P.Z_FLAT - 1, P.Z_FLAT + 1.7)
     return [
         Accessory(
             "belly_pad",
@@ -42,6 +42,7 @@ def build() -> list[Accessory]:
             "battery_pad",
             "Мат батареї",
             grip,
+            bed=(0, 0, 1),
             material="TPU 95A",
             color="soft",
         ),
