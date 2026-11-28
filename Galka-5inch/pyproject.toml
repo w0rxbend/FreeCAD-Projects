@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "galka"
+version = "0.1.0"
+description = "Galka 5-inch: a carbon skeleton wholly clad in printed shells, pebble-smooth"
+requires-python = ">=3.12,<3.13"
+dependencies = ["build123d>=0.9", "numpy>=1.26", "ezdxf>=1.3"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "vtk>=9.3", "pillow>=10", "scipy>=1.13"]
+
+[project.scripts]
+galka = "galka.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/galka"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
