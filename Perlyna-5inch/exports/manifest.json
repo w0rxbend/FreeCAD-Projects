@@ -1,0 +1,269 @@
+{
+ "name": "Perlyna 5-inch",
+ "units": "mm",
+ "datum": "origin = centre of the stack; +X right, +Y front, +Z up; Z = 0 underside of the carbon plate",
+ "wheelbase": 235.0,
+ "prop": {
+  "diameter": 129.5,
+  "margin": 2.5,
+  "tip_gap": 36.7
+ },
+ "motors": {
+  "front_right": [
+   83.085,
+   83.085
+  ],
+  "front_left": [
+   -83.085,
+   83.085
+  ],
+  "rear_right": [
+   83.085,
+   -83.085
+  ],
+  "rear_left": [
+   -83.085,
+   -83.085
+  ]
+ },
+ "heights_z": {
+  "plate": [
+   0,
+   5.0
+  ],
+  "parting_line": 2.5,
+  "deck": [
+   32.0,
+   34.0
+  ],
+  "feet": -4.4
+ },
+ "arm": {
+  "name": "taper 20 -> 12 mm (Perlyna)",
+  "mass": 8.5,
+  "k_vertical": 54.5,
+  "k_side": 454.2,
+  "f_vertical": 621.1,
+  "f_side": 1493.2,
+  "freq": 181.2
+ },
+ "carbon": [
+  {
+   "part": "plate",
+   "file": "plate_5mm_x1",
+   "thickness": 5.0,
+   "qty": 1,
+   "area_mm2": 11747.5,
+   "mass_g": 91.0
+  },
+  {
+   "part": "deck",
+   "file": "deck_2mm_x1",
+   "thickness": 2.0,
+   "qty": 1,
+   "area_mm2": 2851.6,
+   "mass_g": 8.8
+  }
+ ],
+ "carbon_mass_g": 99.8,
+ "printed": [
+  {
+   "part": "shell_top",
+   "title": "\u0412\u0435\u0440\u0445\u043d\u044f \u043e\u0431\u043e\u043b\u043e\u043d\u043a\u0430",
+   "qty": 1,
+   "material": "PETG",
+   "volume_cm3": 14.11,
+   "mass_g_solid": 17.9,
+   "size_mm": [
+    57.8,
+    147.7,
+    31.7
+   ],
+   "hardware": "",
+   "notes": "\u0441\u0442\u043e\u0457\u0442\u044c \u043d\u0430 \u043e\u0431\u0456\u0434\u043a\u0443; \u043c\u043e\u0441\u0442\u0438 \u2014 \u043f\u043b\u0430\u0441\u043a\u0456 \u0442\u0435\u0440\u0430\u0441\u0438 \u0441\u0442\u0435\u043b\u0456; \u0432\u0456\u043a\u043d\u043e \u043a\u0430\u043c\u0435\u0440\u0438, \u043e\u0442\u0432\u043e\u0440\u0438 \u0432\u0435\u043d\u0442\u0438\u043b\u044f\u0446\u0456\u0457",
+   "in_assembly": true
+  },
+  {
+   "part": "shell_belly",
+   "title": "\u0427\u0435\u0440\u0435\u0432\u043e",
+   "qty": 1,
+   "material": "PETG",
+   "volume_cm3": 4.49,
+   "mass_g_solid": 5.7,
+   "size_mm": [
+    57.8,
+    148.2,
+    6.9
+   ],
+   "hardware": "",
+   "notes": "\u0434\u0440\u0443\u043a\u0443\u0454\u0442\u044c\u0441\u044f \u043f\u0456\u0434\u043e\u0448\u0432\u043e\u044e \u0432\u043d\u0438\u0437: \u043f\u043b\u043e\u0441\u043a\u0430 \u043f\u0456\u0434\u043e\u0448\u0432\u0430, \u0444\u0430\u0441\u043a\u0430 45 \u0433\u0440\u0430\u0434\u0443\u0441\u0456\u0432, \u043f\u0440\u044f\u043c\u0430 \u0441\u043f\u0456\u0434\u043d\u0438\u0446\u044f",
+   "in_assembly": true
+  },
+  {
+   "part": "sleeve_top",
+   "title": "\u0420\u0443\u043a\u0430\u0432 \u043f\u0440\u043e\u043c\u0435\u043d\u044f, \u0432\u0435\u0440\u0445",
+   "qty": 4,
+   "material": "PETG",
+   "volume_cm3": 3.74,
+   "mass_g_solid": 4.7,
+   "size_mm": [
+    54.1,
+    65.4,
+    8.9
+   ],
+   "hardware": "",
+   "notes": "\u0443\u0441\u0435\u0440\u0435\u0434\u0438\u043d\u0456 \u2014 \u043a\u0430\u043d\u0430\u043b \u0434\u043b\u044f \u0434\u0440\u043e\u0442\u0456\u0432 \u043c\u043e\u0442\u043e\u0440\u0430",
+   "in_assembly": true
+  },
+  {
+   "part": "sleeve_bottom",
+   "title": "\u0420\u0443\u043a\u0430\u0432 \u043f\u0440\u043e\u043c\u0435\u043d\u044f, \u043d\u0438\u0437",
+   "qty": 4,
+   "material": "PETG",
+   "volume_cm3": 2.81,
+   "mass_g_solid": 3.6,
+   "size_mm": [
+    61.1,
+    65.4,
+    5.1
+   ],
+   "hardware": "",
+   "notes": "",
+   "in_assembly": true
+  },
+  {
+   "part": "pod_top",
+   "title": "\u0427\u0430\u0448\u043a\u0430 \u043c\u043e\u0442\u043e\u0440\u0430",
+   "qty": 4,
+   "material": "PETG",
+   "volume_cm3": 1.48,
+   "mass_g_solid": 1.9,
+   "size_mm": [
+    35.2,
+    35.2,
+    8.0
+   ],
+   "hardware": "",
+   "notes": "",
+   "in_assembly": true
+  },
+  {
+   "part": "pod_foot",
+   "title": "\u041d\u0456\u0436\u043a\u0430 \u043f\u0456\u0434 \u043c\u043e\u0442\u043e\u0440\u043e\u043c",
+   "qty": 4,
+   "material": "PETG",
+   "volume_cm3": 1.97,
+   "mass_g_solid": 2.5,
+   "size_mm": [
+    35.2,
+    35.2,
+    6.9
+   ],
+   "hardware": "",
+   "notes": "\u0434\u0440\u0443\u043a\u0443\u0454\u0442\u044c\u0441\u044f \u043d\u0456\u0436\u043a\u043e\u044e \u0432\u043d\u0438\u0437: \u0444\u0430\u0441\u043a\u0430 45 \u0433\u0440\u0430\u0434\u0443\u0441\u0456\u0432",
+   "in_assembly": true
+  },
+  {
+   "part": "camera_cradle",
+   "title": "\u041b\u043e\u0436\u0435\u043c\u0435\u043d\u0442 \u043a\u0430\u043c\u0435\u0440\u0438",
+   "qty": 1,
+   "material": "PETG",
+   "volume_cm3": 0.96,
+   "mass_g_solid": 1.2,
+   "size_mm": [
+    23.7,
+    12.0,
+    18.0
+   ],
+   "hardware": "2x M2x8 \u0437\u043d\u0438\u0437\u0443 \u043a\u0440\u0456\u0437\u044c \u043f\u043b\u0438\u0442\u0443; 2x M2x5 \u0431\u043e\u043a\u043e\u0432\u0456 \u0433\u0432\u0438\u043d\u0442\u0438 \u043a\u0430\u043c\u0435\u0440\u0438, \u0434\u043e \u0432\u0441\u0442\u0430\u043d\u043e\u0432\u043b\u0435\u043d\u043d\u044f \u043e\u0431\u043e\u043b\u043e\u043d\u043a\u0438",
+   "notes": "",
+   "in_assembly": true
+  },
+  {
+   "part": "belly_pad",
+   "title": "\u041f\u043e\u0434\u0443\u0448\u043a\u0430 \u0447\u0435\u0440\u0435\u0432\u0430",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 15.83,
+   "mass_g_solid": 19.2,
+   "size_mm": [
+    38.1,
+    128.5,
+    4.4
+   ],
+   "hardware": "",
+   "notes": "\u0432\u043a\u043b\u0435\u0457\u0442\u0438 \u0443 \u0432\u0456\u043a\u043d\u043e \u0447\u0435\u0440\u0435\u0432\u0430; \u043a\u0438\u0448\u0435\u043d\u0456 \u043f\u0456\u0434 \u0433\u043e\u043b\u043e\u0432\u043a\u0438 \u0433\u0432\u0438\u043d\u0442\u0456\u0432",
+   "in_assembly": true
+  },
+  {
+   "part": "battery_pad",
+   "title": "\u041c\u0430\u0442 \u0431\u0430\u0442\u0430\u0440\u0435\u0457",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 6.76,
+   "mass_g_solid": 8.2,
+   "size_mm": [
+    37.0,
+    71.0,
+    2.8
+   ],
+   "hardware": "",
+   "notes": "",
+   "in_assembly": true
+  },
+  {
+   "part": "rx_tube",
+   "title": "\u0422\u0440\u0443\u0431\u043a\u0430 \u0430\u043d\u0442\u0435\u043d\u0438 \u043f\u0440\u0438\u0439\u043c\u0430\u0447\u0430",
+   "qty": 2,
+   "material": "TPU 95A",
+   "volume_cm3": 0.42,
+   "mass_g_solid": 0.5,
+   "size_mm": [
+    7.0,
+    7.0,
+    38.0
+   ],
+   "hardware": "",
+   "notes": "\u0434\u0440\u0443\u043a\u0443\u0454\u0442\u044c\u0441\u044f \u043a\u0456\u043d\u0447\u0438\u043a\u043e\u043c \u0432\u043d\u0438\u0437; \u0432\u0441\u0442\u0430\u0432\u0438\u0442\u0438 \u0432 \u043e\u0442\u0432\u0456\u0440 \u0445\u0432\u043e\u0441\u0442\u0430 \u0434\u043e \u0431\u0443\u0440\u0442\u0438\u043a\u0430; \u0434\u0440\u0456\u0442 \u0430\u043d\u0442\u0435\u043d\u0438 \u2014 \u0432 \u043a\u0430\u043d\u0430\u043b",
+   "in_assembly": true
+  },
+  {
+   "part": "vtx_tray",
+   "title": "\u041b\u043e\u0442\u043e\u043a VTX",
+   "qty": 1,
+   "material": "PETG",
+   "volume_cm3": 2.81,
+   "mass_g_solid": 3.6,
+   "size_mm": [
+    29.6,
+    45.6,
+    7.5
+   ],
+   "hardware": "4x M2x8 \u0437\u043d\u0438\u0437\u0443 \u043a\u0440\u0456\u0437\u044c \u043f\u043b\u0438\u0442\u0443; \u0440\u0435\u043c\u0456\u043d\u0435\u0446\u044c 10 \u043c\u043c \u043a\u0440\u0456\u0437\u044c \u043f\u0430\u0437\u0438",
+   "notes": "",
+   "in_assembly": true
+  },
+  {
+   "part": "cap_cradle",
+   "title": "\u041b\u043e\u0436\u0435\u043c\u0435\u043d\u0442 \u043a\u043e\u043d\u0434\u0435\u043d\u0441\u0430\u0442\u043e\u0440\u0430",
+   "qty": 1,
+   "material": "PETG",
+   "volume_cm3": 0.97,
+   "mass_g_solid": 1.2,
+   "size_mm": [
+    16.0,
+    17.0,
+    8.0
+   ],
+   "hardware": "4x M2x6 \u0437\u043d\u0438\u0437\u0443 \u043a\u0440\u0456\u0437\u044c \u043f\u043b\u0438\u0442\u0443; \u0441\u0442\u044f\u0436\u043a\u0430 2.5 \u043c\u043c",
+   "notes": "",
+   "in_assembly": true
+  }
+ ],
+ "skin_mass_g": 108.8,
+ "printed_clashes": [],
+ "freecad": {
+  "objects": 49,
+  "gui": 1
+ }
+}

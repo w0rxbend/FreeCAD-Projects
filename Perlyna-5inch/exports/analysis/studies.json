@@ -1,0 +1,94 @@
+{
+ "model": "Euler-Bernoulli cantilever from the body to the motor; prop discs against the shell's footprint",
+ "E_MPa": 60000.0,
+ "strength_MPa": 600.0,
+ "tip_mass_g": 40.0,
+ "arms": [
+  {
+   "name": "uniform 12 mm",
+   "mass": 7.48649999999995,
+   "k_vertical": 43.13139581990634,
+   "k_side": 248.43683992266057,
+   "f_vertical": 372.67080745341616,
+   "f_side": 894.4099378881988,
+   "freq": 161.67600878544377
+  },
+  {
+   "name": "uniform 16 mm",
+   "mass": 9.981999999999934,
+   "k_vertical": 57.50852775987512,
+   "k_side": 588.8873242611212,
+   "f_vertical": 496.8944099378882,
+   "f_side": 1590.0621118012423,
+   "freq": 185.36402609227713
+  },
+  {
+   "name": "uniform 20 mm",
+   "mass": 12.477499999999914,
+   "k_vertical": 71.88565969984391,
+   "k_side": 1150.1705551975026,
+   "f_vertical": 621.1180124223603,
+   "f_side": 2484.472049689441,
+   "freq": 205.79475720082587
+  },
+  {
+   "name": "taper 20 -> 12 mm, 4 mm thick",
+   "mass": 6.787767524073295,
+   "k_vertical": 27.882991559180454,
+   "k_side": 363.33678189481094,
+   "f_vertical": 397.51552795031046,
+   "f_side": 1194.5424777151175,
+   "freq": 130.25412659148392
+  },
+  {
+   "name": "taper 20 -> 12 mm (Perlyna)",
+   "mass": 8.48470940509162,
+   "k_vertical": 54.45896788902433,
+   "k_side": 454.1709773685137,
+   "f_vertical": 621.1180124223602,
+   "f_side": 1493.1780971438968,
+   "freq": 181.15170963821467
+  }
+ ],
+ "wheelbase": [
+  {
+   "wheelbase": 211.4,
+   "tip_gap": 19.982373542836143,
+   "pebble_clearance": -9.49581254908824
+  },
+  {
+   "wheelbase": 220.0,
+   "tip_gap": 26.063491861040433,
+   "pebble_clearance": -5.633396457151262
+  },
+  {
+   "wheelbase": 225.0,
+   "tip_gap": 29.59902576697317,
+   "pebble_clearance": -3.369766502772612
+  },
+  {
+   "wheelbase": 230.0,
+   "tip_gap": 33.13455967290591,
+   "pebble_clearance": -1.1184605306213826
+  },
+  {
+   "wheelbase": 235.0,
+   "tip_gap": 36.670093578838646,
+   "pebble_clearance": 1.1465837830807089
+  },
+  {
+   "wheelbase": 240.0,
+   "tip_gap": 40.205627484771384,
+   "pebble_clearance": 3.4145970914185937
+  }
+ ],
+ "chosen_arm": {
+  "name": "taper 20 -> 12 mm (Perlyna)",
+  "mass": 8.48470940509162,
+  "k_vertical": 54.45896788902433,
+  "k_side": 454.1709773685137,
+  "f_vertical": 621.1180124223602,
+  "f_side": 1493.1780971438968,
+  "freq": 181.15170963821467
+ }
+}

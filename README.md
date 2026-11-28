@@ -10,6 +10,7 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 
 | | Рама | Клас | База | Пропи | Головна ідея |
 |---|---|---|---|---|---|
+| <img src="Perlyna-5inch/exports/renders/hero.png" width="220"> | [**Perlyna 5"**](Perlyna-5inch/) | 5" у суцільній обшивці, під конкретне залізо | 235 мм | 5.1" | Наступниця Гальки під SpeedyBee 30.5, Rush Tank Max Solo, Foxeer Cat 3 і конденсатор; SMA і трубки RX у хвості, жодного гвинта на виду |
 | <img src="Galka-5inch/exports/renders/hero.png" width="220"> | [**Galka 5"**](Galka-5inch/) | 5" у суцільній обшивці | 225 мм | 5.1" | Карбоновий каркас, повністю вдягнутий у друковану «гальку»: одна лінія роз'єму, дека врівень, усе друкується без підтримок |
 | <img src="Lebid-3.5inch/exports/renders/hero.png" width="220"> | [**Lebid 3.5"**](Lebid-3.5inch/) | 3.5", повністю друкована | 161.8 мм, широкий X | 3.5" | Юнібоді з PA-CF: вигнуті промені-ферми рівної міцності, кокон-канопі друкується без підтримок, батарея знизу |
 | <img src="Bolid-5inch/exports/renders/hero.png" width="220"> | [**Bolid 5"**](Bolid-5inch/) | 5" фрістайл у стилі суперкара | 214 мм | 5.1" | Звужені промені рівної міцності, білий кузов без видимих гвинтів, антикрило-щогла антен |
@@ -25,6 +26,18 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 | <img src="Zhalo-5inch/exports/renders/hero.png" width="220"> | [**Zhalo 5"**](Zhalo-5inch/) | 5" у «бджолиному» стилі | 225 мм | 5.1" | Перша рама репо: SpeedyBee F405, аналоговий VTX, TPU-аксесуари |
 
 ## Галерея
+
+### Perlyna 5" — 5" у суцільній обшивці, під конкретне залізо
+
+[README](Perlyna-5inch/README.md) · [повна галерея](Perlyna-5inch/exports/GALLERY.md)
+
+<img src="Perlyna-5inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Perlyna-5inch/exports/renders/tail.png" width="240"><br><sub>Хвіст: SMA, антени RX, решітка</sub></td>
+<td align="center"><img src="Perlyna-5inch/exports/renders/xray.png" width="240"><br><sub>Каркас крізь обшивку</sub></td>
+<td align="center"><img src="Perlyna-5inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
 
 ### Galka 5" — 5" у суцільній обшивці
 
