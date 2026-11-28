@@ -71,7 +71,11 @@ def wheelbase_study() -> list[Wheelbase]:
     skin = P.GAP + P.T_SHELL  # the top shell's footprint is the plate's body grown by this
     for wb in (211.4, 215.0, 220.0, P.WHEELBASE, 230.0):
         a = wb / 2 / sqrt(2)
-        clear = min(hypot(sx * a - x, sy * a - y) for x, y in pts for sx in (1, -1) for sy in (1, -1)) - P.PROP_KEEPOUT - skin
+        clear = (
+            min(hypot(sx * a - x, sy * a - y) for x, y in pts for sx in (1, -1) for sy in (1, -1))
+            - P.PROP_KEEPOUT
+            - skin
+        )
         out.append(Wheelbase(wb, wb / sqrt(2) - P.PROP_D, clear))
     return out
 

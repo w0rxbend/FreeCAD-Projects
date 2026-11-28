@@ -35,6 +35,7 @@ class Accessory:
     hardware: str = ""
     notes: str = ""
     in_assembly: bool = True
+    thin_share: float = 0.02  # share of the ray samples allowed under THIN (cut edges read as thin)
     checks: list = field(default_factory=list)
 
 
@@ -127,5 +128,11 @@ def check(acc: Accessory) -> list:
         )
     )
     share = PC.thinnest(part, THIN)
-    rows.append((f"no walls under {THIN} mm", share <= 0.02, f"{share:.1%} of the surface"))
+    rows.append(
+        (
+            f"no walls under {THIN} mm",
+            share <= acc.thin_share,
+            f"{share:.1%} of the surface (allowed {acc.thin_share:.0%})",
+        )
+    )
     return rows + list(acc.checks)

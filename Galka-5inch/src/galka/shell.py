@@ -175,7 +175,10 @@ class Body:
 
     def solid(self, grow: float = 0.0) -> Part:
         y0, y1 = self.y_range
-        secs = [section(_ypoint(y), self.outer(y, grow)[1:], P.Z_MID, smooth=True) for y in stations(y0 - grow, y1 + grow, 30)]
+        secs = [
+            section(_ypoint(y), self.outer(y, grow)[1:], P.Z_MID, smooth=True)
+            for y in stations(y0 - grow, y1 + grow, 30)
+        ]
         return Solid.make_loft(secs)
 
     def ceilings(self, ys) -> list:
@@ -192,12 +195,12 @@ class Body:
         top = max(raw)
         levels = []
         z = top
-        while z > P.Z_MID + 2.0:
+        while z > P.Z_MID + 1.0:
             levels.append(z)
             z -= 2.0
 
-        def level(r):
-            return max((v for v in levels if v <= r + 1e-9), default=levels[-1])
+        def level(r):  # never above the section's own limit, so every section ends in a flat ceiling
+            return max((v for v in levels if v <= r + 1e-9), default=r)
 
         ceil = [level(r) for r in raw]
         # a step between terraces happens over RISER mm of length: add stations either side of it
@@ -205,9 +208,11 @@ class Body:
         for i, y in enumerate(ys):
             pts.append((y, ceil[i]))
             if i + 1 < len(ys) and ceil[i + 1] != ceil[i]:
-                mid = (y + ys[i + 1]) / 2
-                lo = min(ceil[i], ceil[i + 1])
-                pts += [(mid - 0.15, ceil[i] if ceil[i] == lo else lo), (mid + 0.15, ceil[i + 1] if ceil[i + 1] == lo else lo)]
+                # the higher terrace is only known to be safe at its own station: step right next to it
+                if ceil[i] > ceil[i + 1]:
+                    pts += [(y + 0.15, ceil[i]), (y + 0.45, ceil[i + 1])]
+                else:
+                    pts += [(ys[i + 1] - 0.45, ceil[i]), (ys[i + 1] - 0.15, ceil[i + 1])]
         pts.sort()
         secs = []
         for y, c in pts:
@@ -226,13 +231,6 @@ def flat_half(y: float) -> float:
 
 
 TOP = Body("shell_top", tuple(P.CREST), P.Z_FLAT, P.Z_DECK - P.T_SHELL)
-BELLY = Body(
-    "shell_belly",
-    ((-66.6, P.Z_MID + 3.2), (-58.0, P.Z_MID + 6.0), (-44.0, P.Z_MID + P.BELLY_DEPTH), (44.0, P.Z_MID + P.BELLY_DEPTH),
-     (58.0, P.Z_MID + 6.0), (65.6, P.Z_MID + 3.2)),  # fmt: skip
-    None,
-    P.T_PLATE + 99.0,
-)
 
 
 # --- arm sleeves -------------------------------------------------------------------------------------
@@ -382,12 +380,36 @@ def shell_top() -> Part:
     return out
 
 
+BELLY_CHAMFER = 3.9  # 45 deg, from the sole up to the skirt
+
+
+def _belly_section(y: float, inner: bool) -> Wire:
+    """Flat sole, 45 deg chamfer, straight skirt to the parting line; the inside is the same, T_SHELL in."""
+    b = GEO.half_width(y, P.GAP + P.T_SHELL)
+    c = min(BELLY_CHAMFER, 0.6 * b)
+    t = P.T_SHELL
+    if inner:
+        k = t * (2**0.5 - 1)  # a 45 deg line moved t along its normal shifts t*(sqrt2 - 1) along each axis
+        half = [(b - t, P.Z_MID + 1.0), (b - t, P.Z_FOOT + c + k), (b - c - k, P.Z_FOOT + t), (0.0, P.Z_FOOT + t)]
+    else:
+        half = [(b, P.Z_MID), (b, P.Z_FOOT + c), (b - c, P.Z_FOOT), (0.0, P.Z_FOOT)]
+    pts = [Vector(x, y, z) for x, z in half] + [Vector(-x, y, z) for x, z in reversed(half[:-1])]
+    return Wire.make_polygon(pts, close=True)
+
+
+def belly_solid(inner: bool = False) -> Part:
+    ys = [p[1] for p in GEO.grown_points(round(P.GAP + P.T_SHELL, 4))]
+    y0, y1 = min(ys) + 0.05, max(ys) - 0.05
+    if inner:
+        y0, y1 = y0 + P.T_SHELL, y1 - P.T_SHELL
+    return Solid.make_loft([_belly_section(y, inner) for y in stations(y0, y1, 34)])
+
+
 @lru_cache
 def shell_belly() -> Part:
-    body = GEO.body_face()
-    up = BELLY.solid() - GEO.prism(offset(body, P.GAP, kind=Kind.ARC), P.Z_MID - 1, P.T_PLATE + P.GAP)
-    up = up - GEO.prism(offset(body, -P.BELLY_WINDOW, kind=Kind.ARC), 0, 40)
-    out = mirrored(up) - carbon_room()
+    """Printed sole-down: a flat ring round the pad's window, a 45 deg chamfer, a skirt up to the plate."""
+    out = belly_solid() - belly_solid(inner=True) - GEO.prism(belly_window(), P.Z_FOOT - 1, P.Z_MID + 1)
+    out = out - carbon_room()
     for q in P.QUADS:
         out = out - sleeve_room(q)
     return out
@@ -395,4 +417,3 @@ def shell_belly() -> Part:
 
 def belly_window() -> object:
     return offset(GEO.body_face(), -P.BELLY_WINDOW, kind=Kind.ARC)
-

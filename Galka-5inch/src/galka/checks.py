@@ -110,7 +110,9 @@ def frame_checks() -> list[Row]:
         web = plate_web(make().face)
         rows.append((f"{name}: narrowest carbon web", web >= MIN_WEB - 1e-6, f"{web:.2f} mm"))
     c, a = carbon_mass()
-    rows.append((f"skeleton mass under {MASS_LIMIT:g} g", c + a < MASS_LIMIT, f"{c:.1f} g carbon + {a:.1f} g standoffs"))
+    rows.append(
+        (f"skeleton mass under {MASS_LIMIT:g} g", c + a < MASS_LIMIT, f"{c:.1f} g carbon + {a:.1f} g standoffs")
+    )
     return rows
 
 
@@ -135,6 +137,30 @@ def skin_checks() -> list[Row]:
             covered += 1
     share = covered / len(samples)
     rows.append(("the skin hides the plate's edge all round", share >= 0.97, f"{covered}/{len(samples)} points"))
+    # the ray test reads cut edges as thin; this measures the body shells' walls exactly, by line cuts
+    from build123d import Box, Pos
+
+    from galka import shell as S
+
+    worst = {}
+    for name, part, zs in (
+        ("shell_top", S.shell_top(), (6.0, 12.0, 18.0, 24.0)),
+        ("shell_belly", S.shell_belly(), (0.5, -1.0)),
+    ):
+        best = float("inf")
+        for y in (-40.0, -30.0, 25.0, 35.0):
+            for z in zs:
+                hit = part & (Pos(0, y, z) * Box(90, 0.01, 0.01))
+                for sol in hit.solids() if hit is not None else []:
+                    best = min(best, sol.bounding_box().size.X)
+        worst[name] = best
+    rows.append(
+        (
+            f"body shells' side walls at least {P.T_SHELL - 0.15:.2f} mm",
+            min(worst.values()) >= P.T_SHELL - 0.15,
+            ", ".join(f"{k} {v:.2f} mm" for k, v in worst.items()),
+        )
+    )
     return rows
 
 

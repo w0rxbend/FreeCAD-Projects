@@ -86,13 +86,14 @@ STANDOFFS = [(13.0, 25.0), (-13.0, 25.0), (13.0, -27.0), (-13.0, -27.0)]
 STANDOFF_D = 5.0
 D_M3 = 3.2
 D_M2 = 2.2
-VTX_Y = -46.0
-VTX_HOLES = 25.5  # M2, a digital air unit on nylon spacers on the plate's tail
+VTX_Y = -43.0
+VTX_HOLES = 20.0  # M2, a 'lite' digital air unit (25 x 25) on nylon spacers on the plate's tail
 CRADLE_HOLES = [(6.0, 42.0), (-6.0, 42.0)]  # the camera cradle, M2
 
 # --- deck ----------------------------------------------------------------------------------------
 DECK_INSET = 1.8  # the deck is the top shell's flat, this far in (GAP + the rebate's wall)
 DECK_MIN = 8.0  # half width below which the deck stops: the shell closes over nose and tail
+DECK_Y1 = 37.0  # and it stops short of the camera's sweep
 STRAP_X = 14.0
 STRAP = (24.0, 2.6)  # slot length, width
 STRAP_Y = -5.0

@@ -5,9 +5,7 @@ import sys
 
 def check() -> bool:
     from galka import accessories as ACC
-    from galka.checks import frame_checks, report
-
-    from galka.checks import skin_checks
+    from galka.checks import frame_checks, report, skin_checks
 
     ok = report(frame_checks())
     bad = 0

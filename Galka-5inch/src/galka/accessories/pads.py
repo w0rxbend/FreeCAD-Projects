@@ -20,7 +20,12 @@ def build() -> list[Accessory]:
     for xy in GEO.vtx_holes() + list(P.CRADLE_HOLES):
         pad = pad - prism(disc(xy, HEAD_M2), -POCKET, 1)
     bw, bl, _bh = G.BATTERY
-    deck = GEO.rect(-(P.STRAP_X - P.STRAP[1] / 2 - 0.6), G.BATTERY_Y - bl / 2 + 2, P.STRAP_X - P.STRAP[1] / 2 - 0.6, G.BATTERY_Y + bl / 2 - 2)
+    deck = GEO.rect(
+        -(P.STRAP_X - P.STRAP[1] / 2 - 0.6),
+        G.BATTERY_Y - bl / 2 + 2,
+        P.STRAP_X - P.STRAP[1] / 2 - 0.6,
+        G.BATTERY_Y + bl / 2 - 2,
+    )
     grip = prism(deck & GEO.deck_outline(), P.Z_FLAT, P.Z_FLAT + G.PAD_T)
     return [
         Accessory(
