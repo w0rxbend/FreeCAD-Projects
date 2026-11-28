@@ -1,0 +1,89 @@
+{
+ "model": "Euler-Bernoulli cantilever from the body to the motor; prop discs against the shell's footprint",
+ "E_MPa": 60000.0,
+ "strength_MPa": 600.0,
+ "tip_mass_g": 40.0,
+ "arms": [
+  {
+   "name": "uniform 12 mm",
+   "mass": 7.300500000000018,
+   "k_vertical": 46.512767841046994,
+   "k_side": 267.91354276443064,
+   "f_vertical": 382.1656050955414,
+   "f_side": 917.1974522292994,
+   "freq": 167.98362835935535
+  },
+  {
+   "name": "uniform 16 mm",
+   "mass": 9.734000000000025,
+   "k_vertical": 62.01702378806266,
+   "k_side": 635.0543235897616,
+   "f_vertical": 509.5541401273885,
+   "f_side": 1630.5732484076434,
+   "freq": 192.62819714237287
+  },
+  {
+   "name": "uniform 20 mm",
+   "mass": 12.167500000000034,
+   "k_vertical": 77.52127973507832,
+   "k_side": 1240.3404757612532,
+   "f_vertical": 636.9426751592357,
+   "f_side": 2547.770700636943,
+   "freq": 213.8945553818692
+  },
+  {
+   "name": "taper 20 -> 12 mm, 4 mm thick",
+   "mass": 6.61912733713986,
+   "k_vertical": 30.068934437486273,
+   "k_side": 391.821295442211,
+   "f_vertical": 407.64331210191074,
+   "f_side": 1224.9766809690057,
+   "freq": 135.32936672393996
+  },
+  {
+   "name": "taper 20 -> 12 mm (Galka)",
+   "mass": 8.273909171424824,
+   "k_vertical": 58.72838757321538,
+   "k_side": 489.7766193027638,
+   "f_vertical": 636.9426751592355,
+   "f_side": 1531.220851211257,
+   "freq": 188.23192059053017
+  }
+ ],
+ "wheelbase": [
+  {
+   "wheelbase": 211.4,
+   "tip_gap": 19.982373542836143,
+   "pebble_clearance": -5.381213964283388
+  },
+  {
+   "wheelbase": 215.0,
+   "tip_gap": 22.527957955107695,
+   "pebble_clearance": -3.7237772555443542
+  },
+  {
+   "wheelbase": 220.0,
+   "tip_gap": 26.063491861040433,
+   "pebble_clearance": -1.4096559073172643
+  },
+  {
+   "wheelbase": 225.0,
+   "tip_gap": 29.59902576697317,
+   "pebble_clearance": 0.9164454365560686
+  },
+  {
+   "wheelbase": 230.0,
+   "tip_gap": 33.13455967290591,
+   "pebble_clearance": 3.253699298029653
+  }
+ ],
+ "chosen_arm": {
+  "name": "taper 20 -> 12 mm (Galka)",
+  "mass": 8.273909171424824,
+  "k_vertical": 58.72838757321538,
+  "k_side": 489.7766193027638,
+  "f_vertical": 636.9426751592355,
+  "f_side": 1531.220851211257,
+  "freq": 188.23192059053017
+ }
+}

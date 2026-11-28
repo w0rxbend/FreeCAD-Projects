@@ -10,6 +10,7 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 
 | | Рама | Клас | База | Пропи | Головна ідея |
 |---|---|---|---|---|---|
+| <img src="Galka-5inch/exports/renders/hero.png" width="220"> | [**Galka 5"**](Galka-5inch/) | 5" у суцільній обшивці | 225 мм | 5.1" | Карбоновий каркас, повністю вдягнутий у друковану «гальку»: одна лінія роз'єму, дека врівень, усе друкується без підтримок |
 | <img src="Lebid-3.5inch/exports/renders/hero.png" width="220"> | [**Lebid 3.5"**](Lebid-3.5inch/) | 3.5", повністю друкована | 161.8 мм, широкий X | 3.5" | Юнібоді з PA-CF: вигнуті промені-ферми рівної міцності, кокон-канопі друкується без підтримок, батарея знизу |
 | <img src="Bolid-5inch/exports/renders/hero.png" width="220"> | [**Bolid 5"**](Bolid-5inch/) | 5" фрістайл у стилі суперкара | 214 мм | 5.1" | Звужені промені рівної міцності, білий кузов без видимих гвинтів, антикрило-щогла антен |
 | <img src="Vektor-7.5inch/exports/renders/hero.png" width="220"> | [**Vektor 7.5"**](Vektor-7.5inch/) | 7.5" лонг-рейндж | 320 мм | 7.5" | Промені — коробчаті балки з двох карбонових обшивок і стінок; хвостова щогла під VTX і 2 RX-антени |
@@ -24,6 +25,18 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 | <img src="Zhalo-5inch/exports/renders/hero.png" width="220"> | [**Zhalo 5"**](Zhalo-5inch/) | 5" у «бджолиному» стилі | 225 мм | 5.1" | Перша рама репо: SpeedyBee F405, аналоговий VTX, TPU-аксесуари |
 
 ## Галерея
+
+### Galka 5" — 5" у суцільній обшивці
+
+[README](Galka-5inch/README.md) · [повна галерея](Galka-5inch/exports/GALLERY.md)
+
+<img src="Galka-5inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Galka-5inch/exports/renders/skin.png" width="240"><br><sub>Обшивка</sub></td>
+<td align="center"><img src="Galka-5inch/exports/renders/xray.png" width="240"><br><sub>Каркас крізь обшивку</sub></td>
+<td align="center"><img src="Galka-5inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
 
 ### Lebid 3.5" — повністю друкована 3.5"
 
