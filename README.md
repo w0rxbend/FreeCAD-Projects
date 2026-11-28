@@ -3,12 +3,14 @@
 Параметричні FPV-рами (Python + build123d, з експортом у FreeCAD) і кілька корпусів, зроблених у FreeCAD вручну.
 
 Кожна рама — окремий Python-проєкт із перевірками, тестами і готовими файлами:
-DXF/STEP для різки карбону, STL/3MF для друку, `.FCStd` для FreeCAD. Деталі — у README кожної папки.
+DXF/STEP для різки карбону (крім Lebid — вона вся друкована), STL/3MF для друку, `.FCStd` для FreeCAD.
+Деталі — у README кожної папки.
 
 ## Рами
 
 | | Рама | Клас | База | Пропи | Головна ідея |
 |---|---|---|---|---|---|
+| <img src="Lebid-3.5inch/exports/renders/hero.png" width="220"> | [**Lebid 3.5"**](Lebid-3.5inch/) | 3.5", повністю друкована | 161.8 мм, широкий X | 3.5" | Юнібоді з PA-CF: вигнуті промені-ферми рівної міцності, кокон-канопі друкується без підтримок, батарея знизу |
 | <img src="Bolid-5inch/exports/renders/hero.png" width="220"> | [**Bolid 5"**](Bolid-5inch/) | 5" фрістайл у стилі суперкара | 214 мм | 5.1" | Звужені промені рівної міцності, білий кузов без видимих гвинтів, антикрило-щогла антен |
 | <img src="Vektor-7.5inch/exports/renders/hero.png" width="220"> | [**Vektor 7.5"**](Vektor-7.5inch/) | 7.5" лонг-рейндж | 320 мм | 7.5" | Промені — коробчаті балки з двох карбонових обшивок і стінок; хвостова щогла під VTX і 2 RX-антени |
 | <img src="Tigerbeetle-7inch/exports/renders/hero.png" width="220"> | [**Tiger Beetle 7"**](Tigerbeetle-7inch/) | 7", відтворена зі сканів | 304.2 мм | 7" | Контури з обводки на аркушах A4, накладання на скани, 5 варіантів бокових панелей |
@@ -22,6 +24,18 @@ DXF/STEP для різки карбону, STL/3MF для друку, `.FCStd` �
 | <img src="Zhalo-5inch/exports/renders/hero.png" width="220"> | [**Zhalo 5"**](Zhalo-5inch/) | 5" у «бджолиному» стилі | 225 мм | 5.1" | Перша рама репо: SpeedyBee F405, аналоговий VTX, TPU-аксесуари |
 
 ## Галерея
+
+### Lebid 3.5" — повністю друкована 3.5"
+
+[README](Lebid-3.5inch/README.md) · [повна галерея](Lebid-3.5inch/exports/GALLERY.md)
+
+<img src="Lebid-3.5inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Lebid-3.5inch/exports/renders/complete_top.png" width="240"><br><sub>Зверху</sub></td>
+<td align="center"><img src="Lebid-3.5inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана рама</sub></td>
+<td align="center"><img src="Lebid-3.5inch/exports/renders/accessories.png" width="240"><br><sub>Друковані деталі</sub></td>
+</tr></table>
 
 ### Bolid 5" — 5" фрістайл у стилі суперкара
 

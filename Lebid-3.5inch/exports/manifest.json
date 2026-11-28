@@ -1,0 +1,124 @@
+{
+ "name": "Lebid 3.5-inch",
+ "units": "mm",
+ "datum": "origin = centre of the stack; +X right, +Y front, +Z up; Z = 0 underside of the unibody",
+ "layout": "wide X",
+ "motors": {
+  "front_right": [
+   61.95,
+   52.0
+  ],
+  "front_left": [
+   -61.95,
+   52.0
+  ],
+  "rear_right": [
+   61.95,
+   -52.0
+  ],
+  "rear_left": [
+   -61.95,
+   -52.0
+  ]
+ },
+ "diagonal": 161.8,
+ "prop": {
+  "diameter": 88.9,
+  "margin": 2.5,
+  "tip_gap": 15.1
+ },
+ "heights_z": {
+  "floor": 2.0,
+  "motor_face": 3.5,
+  "rim": 9.0,
+  "arm_root": 13.0
+ },
+ "arm": {
+  "name": "truss, fully stressed chords (Lebid)",
+  "mass": 6.2,
+  "k_vertical": 65.4,
+  "k_side": 384.2,
+  "f_vertical": 220.0,
+  "f_side": 766.7,
+  "freq": 219.2
+ },
+ "frame": [
+  {
+   "part": "unibody",
+   "material": "PA-CF (PETG-CF works; see README)",
+   "volume_cm3": 45.13,
+   "mass_g_solid": 54.2,
+   "size_mm": [
+    153.9,
+    134.0,
+    19.0
+   ],
+   "orientation": "as exported: Z up, standing on its bottom face"
+  },
+  {
+   "part": "canopy",
+   "material": "PA-CF (PETG-CF works; see README)",
+   "volume_cm3": 14.39,
+   "mass_g_solid": 17.3,
+   "size_mm": [
+    39.2,
+    101.0,
+    25.0
+   ],
+   "orientation": "as exported: Z up, standing on its bottom face"
+  }
+ ],
+ "frame_mass_g": 71.5,
+ "printed": [
+  {
+   "part": "motor_bumper",
+   "title": "\u0411\u0430\u043c\u043f\u0435\u0440 \u043c\u043e\u0442\u043e\u0440\u0430",
+   "qty": 4,
+   "material": "TPU 95A",
+   "volume_cm3": 1.09,
+   "size_mm": [
+    34.0,
+    34.0,
+    7.0
+   ],
+   "hardware": "",
+   "notes": "TPU 95A, 4 \u0448\u0442; \u043d\u0430\u0442\u044f\u0433\u043d\u0443\u0442\u0438 \u043d\u0430 \u0447\u0430\u0448\u043a\u0443 \u043c\u043e\u0442\u043e\u0440\u0430, \u0437\u0430 \u043f\u043e\u0442\u0440\u0435\u0431\u0438 \u043a\u0440\u0430\u043f\u043b\u044e CA",
+   "in_assembly": true
+  },
+  {
+   "part": "battery_pad",
+   "title": "\u0410\u043d\u0442\u0438\u043a\u043e\u0432\u0437\u043d\u0438\u0439 \u043c\u0430\u0442 \u0431\u0430\u0442\u0430\u0440\u0435\u0457",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 2.57,
+   "size_mm": [
+    27.4,
+    66.0,
+    1.6
+   ],
+   "hardware": "",
+   "notes": "TPU 95A; \u043f\u0440\u0438\u043a\u043b\u0435\u0457\u0442\u0438 \u043f\u0456\u0434 \u043f\u0456\u0434\u043b\u043e\u0433\u0443, \u043a\u0430\u043d\u0430\u0432\u043a\u0438 \u0434\u043e \u0431\u0430\u0442\u0430\u0440\u0435\u0457",
+   "in_assembly": true
+  },
+  {
+   "part": "antenna_boot",
+   "title": "\u0425\u0432\u043e\u0441\u0442\u043e\u0432\u0438\u0439 \u043f\u043b\u0430\u0432\u043d\u0438\u043a \u0437 \u0430\u043d\u0442\u0435\u043d\u0430\u043c\u0438",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 1.04,
+   "size_mm": [
+    34.4,
+    24.0,
+    3.2
+   ],
+   "hardware": "",
+   "notes": "TPU 95A; \u0432\u0441\u0442\u0430\u0432\u0438\u0442\u0438 \u0432 \u043f\u0430\u0437 \u0445\u0432\u043e\u0441\u0442\u0430 \u043a\u0430\u043d\u043e\u043f\u0456; \u0430\u043d\u0442\u0435\u043d\u0443 VTX \u2014 \u0441\u0442\u044f\u0436\u043a\u0430\u043c\u0438 \u0432\u0437\u0434\u043e\u0432\u0436 \u0440\u0435\u0431\u0440\u0430, \u043f\u0440\u043e\u0432\u043e\u0434\u0438 RX \u2014 \u0432 \u043e\u0442\u0432\u0456\u0440 \u0443\u0433\u043e\u0440\u0456",
+   "in_assembly": true
+  }
+ ],
+ "accessory_clashes": [],
+ "freecad": {
+  "objects": 25,
+  "gui": 1
+ }
+}

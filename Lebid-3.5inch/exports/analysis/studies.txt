@@ -1,0 +1,14 @@
+Layout (prop keepout radius 47.0 mm)
+                                            X      Y   diag   nose  gap F-R  gap L-R  roll I pitch I
+true X, smallest for the tip gap         51.2   51.2  144.8    4.2     13.5     13.5    0.68    0.97
+true X, wide enough for the nose         62.0   62.0  175.2   15.0     35.0     35.0    1.00    1.42
+wide X (Lebid)                           62.0   52.0  161.8   15.0     15.1     35.0    1.00    1.00
+
+Arm, tub wall to motor collar; load on the motor axis; E 4.2 GPa, strength 60 MPa
+                                             g   k up  k side   F up  F side    Hz
+flat plank 5 mm, same outline              4.4   15.4   226.2    100     438   107
+flat plank 8 mm, same outline              7.1   63.2   361.9    255     701   215
+solid, 13 -> 7 mm tall                     9.2  140.1   471.9    407     866   318
+truss, chords 2.4 mm, 13 -> 7 mm           5.5   43.4   306.2    121     558   179
+solid, as tall, narrowed to Lebid's mass   6.2   94.8   146.1    275     396   264
+truss, fully stressed chords (Lebid)       6.2   65.4   384.2    220     767   219

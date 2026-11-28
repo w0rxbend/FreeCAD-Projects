@@ -1,0 +1,107 @@
+{
+ "model": "Euler-Bernoulli cantilever from the tub wall to the motor collar; motor layout by prop discs",
+ "E_MPa": 4200.0,
+ "strength_MPa": 60.0,
+ "density_g_cm3": 1.2,
+ "tip_mass_g": 33.0,
+ "arms": [
+  {
+   "name": "flat plank 5 mm, same outline",
+   "mass": 4.434477869529861,
+   "k_vertical": 15.42436319118791,
+   "k_side": 226.16366793001814,
+   "f_vertical": 99.52763541844482,
+   "f_side": 437.92159584115717,
+   "freq": 107.09622923373557
+  },
+  {
+   "name": "flat plank 8 mm, same outline",
+   "mass": 7.0951645912477765,
+   "k_vertical": 63.17819163110568,
+   "k_side": 361.86186868802895,
+   "f_vertical": 254.79074667121873,
+   "f_side": 700.6745533458515,
+   "freq": 214.7440904040556
+  },
+  {
+   "name": "solid, 13 -> 7 mm tall",
+   "mass": 9.219307341280516,
+   "k_vertical": 140.1361719227475,
+   "k_side": 471.90515576921086,
+   "f_vertical": 406.55991720101366,
+   "f_side": 865.6554738596554,
+   "freq": 317.50166101449184
+  },
+  {
+   "name": "truss, chords 2.4 mm, 13 -> 7 mm",
+   "mass": 5.46348244372204,
+   "k_vertical": 43.43313752553586,
+   "k_side": 306.238980858135,
+   "f_vertical": 121.12391660737246,
+   "f_side": 557.5959045546842,
+   "freq": 179.06576112137455
+  },
+  {
+   "name": "solid, as tall, narrowed to Lebid's mass",
+   "mass": 6.236595110783837,
+   "k_vertical": 94.7980723827328,
+   "k_side": 146.08394634133515,
+   "f_vertical": 275.02604024310017,
+   "f_side": 396.1353442772812,
+   "freq": 263.8338941238883
+  },
+  {
+   "name": "truss, fully stressed chords (Lebid)",
+   "mass": 6.236595110783837,
+   "k_vertical": 65.43430243637324,
+   "k_side": 384.24257774898535,
+   "f_vertical": 219.99999999999991,
+   "f_side": 766.6918304094091,
+   "freq": 219.1964785536759
+  }
+ ],
+ "layout": [
+  {
+   "name": "true X, smallest for the tip gap",
+   "x": 51.2,
+   "y": 51.2,
+   "diagonal": 144.81546878700493,
+   "nose_channel": 4.25,
+   "tip_gap_side": 13.5,
+   "tip_gap_front": 13.5,
+   "roll_inertia": 0.6830575570264494,
+   "pitch_inertia": 0.969467455621302
+  },
+  {
+   "name": "true X, wide enough for the nose",
+   "x": 61.95,
+   "y": 61.95,
+   "diagonal": 175.2210603780265,
+   "nose_channel": 15.0,
+   "tip_gap_side": 35.0,
+   "tip_gap_front": 35.0,
+   "roll_inertia": 1.0,
+   "pitch_inertia": 1.4193056582840238
+  },
+  {
+   "name": "wide X (Lebid)",
+   "x": 61.95,
+   "y": 52.0,
+   "diagonal": 161.76282020291313,
+   "nose_channel": 15.0,
+   "tip_gap_side": 15.099999999999994,
+   "tip_gap_front": 35.0,
+   "roll_inertia": 1.0,
+   "pitch_inertia": 1.0
+  }
+ ],
+ "chosen_arm": {
+  "name": "truss, fully stressed chords (Lebid)",
+  "mass": 6.236595110783837,
+  "k_vertical": 65.43430243637324,
+  "k_side": 384.24257774898535,
+  "f_vertical": 219.99999999999991,
+  "f_side": 766.6918304094091,
+  "freq": 219.1964785536759
+ }
+}
