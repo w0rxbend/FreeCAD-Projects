@@ -109,7 +109,6 @@ STRAP_Y = -3.0
 # --- shells --------------------------------------------------------------------------------------
 GAP = 0.3  # shell to carbon
 T_SHELL = 1.3
-FULLNESS = 2.8  # superellipse exponent of the body shells' cross-sections
 SKIRT = 3.0  # the shells rise straight this far from the parting line: over the plate's edge
 # the top shell's ridge along its length (the virtual apex of its faceted sections) before it is cut flat
 # at Z_FLAT: high in the middle, so the flat is wide enough for the deck; nose and tail keep a sharp ridge

@@ -77,7 +77,7 @@ def frame_renders() -> list[Path]:
     # the tail: antennas, close up
     top = [a.part for a in ACC.assembly() if a.name == "shell_top"]
     out.append(render(full, OUT / "nose.png", "low", zoom=1.0, focus=top))
-    tail = [a.part for a in ACC.assembly() if a.name == "rx_tube"]
+    tail = [p for a in ACC.assembly() if a.name == "rx_tube" for p in (a.part, *a.instances)]
     out.append(render(full, OUT / "tail.png", "tail", zoom=1.0, focus=tail))
     pod = [a.part for a in ACC.assembly() if a.name in ("pod_top", "pod_foot", "leg_boot")]
     out.append(render(_frame() + _accessories() + _gear(False), OUT / "pod.png", "front_iso", zoom=1.0, focus=pod))

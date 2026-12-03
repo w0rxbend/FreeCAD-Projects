@@ -148,12 +148,12 @@ os._exit(0)
 
 
 def freecad_document(index: Path) -> dict:
-    """Build Krapla-5inch.FCStd with FreeCAD itself, if FREECAD_APPRUN points at a FreeCAD AppRun."""
+    """Build Krapla-7inch.FCStd with FreeCAD itself, if FREECAD_APPRUN points at a FreeCAD AppRun."""
     if not FREECAD or not Path(FREECAD).exists():
         return {"skipped": "set FREECAD_APPRUN to a FreeCAD AppRun to build the .FCStd"}
     script = index.parent / "make_fcstd.py"
     script.write_text(SCRIPT)
-    target = OUT / "assembly" / "Krapla-5inch.FCStd"
+    target = OUT / "assembly" / "Krapla-7inch.FCStd"
     result = index.parent / "result.json"
     # FreeCAD's GUI takes its script arguments from sys.argv; the last three are ours
     cmd = [
@@ -175,7 +175,7 @@ def freecad_document(index: Path) -> dict:
 def manifest(cut: list, prints: list) -> dict:
     arm = AN.chosen()
     return {
-        "name": "Krapla 5-inch",
+        "name": "Krapla 7-inch",
         "units": "mm",
         "datum": "origin = centre of the stack; +X right, +Y front, +Z up; Z = 0 underside of the carbon plate",
         "wheelbase": P.WHEELBASE,

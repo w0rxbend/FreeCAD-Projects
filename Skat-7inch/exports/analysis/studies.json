@@ -1,0 +1,89 @@
+{
+ "model": "Euler-Bernoulli cantilever from the body to the motor; prop discs against the shell's footprint",
+ "E_MPa": 60000.0,
+ "strength_MPa": 600.0,
+ "tip_mass_g": 60.0,
+ "arms": [
+  {
+   "name": "uniform 12 mm",
+   "mass": 9.765000000000013,
+   "k_vertical": 19.436284923733194,
+   "k_side": 111.95300116070318,
+   "f_vertical": 285.7142857142857,
+   "f_side": 685.7142857142857,
+   "freq": 88.86501565084241
+  },
+  {
+   "name": "uniform 16 mm",
+   "mass": 13.020000000000017,
+   "k_vertical": 25.915046564977583,
+   "k_side": 265.3700768253705,
+   "f_vertical": 380.95238095238096,
+   "f_side": 1219.047619047619,
+   "freq": 101.97556514393972
+  },
+  {
+   "name": "uniform 24 mm",
+   "mass": 19.530000000000026,
+   "k_vertical": 38.87256984746639,
+   "k_side": 895.6240092856254,
+   "f_vertical": 571.4285714285714,
+   "f_side": 2742.8571428571427,
+   "freq": 123.37653852382934
+  },
+  {
+   "name": "taper 24 -> 14 mm, 4 mm thick",
+   "mass": 10.470259200633176,
+   "k_vertical": 14.966072412241806,
+   "k_side": 273.7887793891995,
+   "f_vertical": 365.71428571428567,
+   "f_side": 1281.374865735768,
+   "freq": 77.87344018431341
+  },
+  {
+   "name": "taper 24 -> 14 mm (Skat)",
+   "mass": 13.08782400079147,
+   "k_vertical": 29.23061018015978,
+   "k_side": 342.2359742364994,
+   "f_vertical": 571.4285714285713,
+   "f_side": 1601.71858216971,
+   "freq": 108.28868425997695
+  }
+ ],
+ "wheelbase": [
+  {
+   "wheelbase": 280.0,
+   "tip_gap": 20.189898732233274,
+   "pebble_clearance": -2.3981073882173036
+  },
+  {
+   "wheelbase": 285.0,
+   "tip_gap": 23.725432638166012,
+   "pebble_clearance": -0.084361057220113
+  },
+  {
+   "wheelbase": 290.0,
+   "tip_gap": 27.26096654409875,
+   "pebble_clearance": 2.2387997375705537
+  },
+  {
+   "wheelbase": 300.0,
+   "tip_gap": 34.332034355964225,
+   "pebble_clearance": 6.910575973755309
+  },
+  {
+   "wheelbase": 310.0,
+   "tip_gap": 41.4031021678297,
+   "pebble_clearance": 11.612606920774292
+  }
+ ],
+ "chosen_arm": {
+  "name": "taper 24 -> 14 mm (Skat)",
+  "mass": 13.08782400079147,
+  "k_vertical": 29.23061018015978,
+  "k_side": 342.2359742364994,
+  "f_vertical": 571.4285714285713,
+  "f_side": 1601.71858216971,
+  "freq": 108.28868425997695
+ }
+}

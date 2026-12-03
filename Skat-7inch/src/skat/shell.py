@@ -15,6 +15,7 @@ from build123d import (
     Align,
     Axis,
     Circle,
+    Compound,
     Cone,
     Cylinder,
     Edge,
@@ -409,7 +410,7 @@ def largest(part: Part, crumbs: float = 0.01) -> Part:
     """The one real solid of a boolean that also left zero-volume crumbs on coincident faces."""
     solids = sorted(part.solids(), key=lambda s: s.volume, reverse=True)
     if len(solids) > 1 and sum(s.volume for s in solids[1:]) < crumbs:
-        return Part(solids[0].wrapped)
+        return Part(Compound([solids[0]]).wrapped)
     return part
 
 
