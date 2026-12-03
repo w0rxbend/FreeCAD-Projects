@@ -78,7 +78,7 @@ def build() -> list[Accessory]:
             material="TPU 95A",
             color="soft",
             bridges=12.0,  # the four blind pilot holes' ends
-            notes="друкується фланцем на столі; конус звужується вгору на 21 градус",
+            notes="друкується фланцем на столі; конус звужується вгору на 23 градуси",
         ),
         Accessory(
             "light_pipe",

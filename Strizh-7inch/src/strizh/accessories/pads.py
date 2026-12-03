@@ -1,4 +1,4 @@
-"""The soft parts: the belly's pad (the quad stands on it and on the four motor feet) and the battery's grip."""
+"""The soft parts: the belly's pad (the quad stands on its four TPU legs, the belly 12 mm up) and the battery grip."""
 
 from build123d import Kind, offset
 

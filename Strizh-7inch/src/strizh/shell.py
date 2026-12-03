@@ -10,7 +10,7 @@ ending in a flat ceiling the printer bridges:
 
 from dataclasses import dataclass
 from functools import lru_cache
-from math import cos, hypot, pi, radians, sin, tan
+from math import cos, hypot, pi, radians, sin, sqrt, tan
 
 from build123d import (
     Axis,
@@ -223,6 +223,9 @@ def curve(points, y: float) -> float:
     return points[-1][1]
 
 
+CAVITY_TIP_IN = 0.3  # the cavity stops this far short of the plate's tips (+ GAP): the tips keep their wall
+
+
 @dataclass(frozen=True)
 class Body:
     """A shell over the plate's body, built upward from the rim."""
@@ -239,6 +242,15 @@ class Body:
     def outer(self, y: float, grow: float = 0.0) -> list:
         return facet_profile(self.b(y, grow), curve(self.crest, y) + grow, self.z_flat)
 
+    def inner_outer(self, y: float) -> list:
+        """The outside the cavity is inset from: narrowed to the true plan offset of the plate (GAP) and
+        lowered where the crest falls steeply, so the wall stays T_SHELL thick at the nose and the tail too
+        (the way Skat 7" fixed Krapla's engine: its tips thinned the skirt to ~0.6 mm)."""
+        b = max(GEO.half_width(y, P.GAP), 0.6) + P.T_SHELL
+        slope = curve(self.crest, y + 0.5) - curve(self.crest, y - 0.5)
+        zt = curve(self.crest, y) - P.T_SHELL * (sqrt(1 + slope * slope) - 1)
+        return facet_profile(b, zt, self.z_flat)
+
     @property
     def y_range(self):
         ys = [p[1] for p in GEO.body_points()]
@@ -254,6 +266,8 @@ class Body:
         return Solid.make_loft(secs)
 
     def ceilings(self, ys) -> list:
+        # the terraces are planned on the outside, as in Krapla (the inside's narrower tips would drop the
+        # tail's terrace onto the VTX); each section then clamps its ceiling to what its inside holds
         raw = [min(raw_ceiling(self.outer(y), P.T_SHELL, self.bridge_half), self.ceiling_cap) for y in ys]
         return raw
 
@@ -261,7 +275,7 @@ class Body:
     def cavity(self) -> Part:
         """Flat ceilings in terraces 2 mm apart: no ceiling slopes between a bridge and a 45 deg wall."""
         ys0 = [p[1] for p in GEO.body_points()]
-        y0, y1 = min(ys0) - P.GAP, max(ys0) + P.GAP
+        y0, y1 = min(ys0) - P.GAP + CAVITY_TIP_IN, max(ys0) + P.GAP - CAVITY_TIP_IN
         ys = stations(y0, y1, 40)
         raw = self.ceilings(ys)
         top = max(raw)
@@ -288,7 +302,10 @@ class Body:
         pts.sort()
         secs = []
         for y, c in pts:
-            prof = self.outer(y)
+            prof = self.inner_outer(y)
+            # a step station sits 0.15 mm past its terrace's own station; at the nose's tip the section
+            # narrows so fast that the terrace may not fit there: never above what the section itself holds
+            c = min(c, raw_ceiling(prof, P.T_SHELL, self.bridge_half))
             secs.append(section(_ypoint(y), inner_profile(prof, P.T_SHELL, c), P.Z_MID - 1.0, smooth=False))
         return Solid.make_loft(secs, ruled=True)
 
@@ -430,13 +447,14 @@ def leg_screws(quad: str) -> list:
     return [P.on_arm(quad, P.U_MOTOR + a, b) for a, b in ((r, 0), (-r, 0), (0, r), (0, -r))]
 
 
-LEG_PILOT = (1.8, 3.5)  # the leg's screw pilots: diameter, depth
+LEG_PILOT = (1.8, 3.5)  # the leg's screw pilots: diameter, depth (1.5 mm of floor under them)
+LEG_LAND = 1.0
 
 
 @lru_cache
 def leg(quad: str) -> Part:
     """A short TPU landing leg under a motor's foot: a flange screwed to the foot's ring, then a hollow cone
-    narrowing 21 deg to a ring on the ground. Printed flange-down: the cone leans in going up."""
+    narrowing 23 deg to a ring on the ground. Printed flange-down: the cone leans in going up."""
     g = P.LEG
     zf, zl, h = P.Z_FOOT, P.Z_LEG, g["h"]
 
@@ -447,8 +465,10 @@ def leg(quad: str) -> Part:
     prof = [
         (11.0, z_fl),
         (r_o(z_fl) - g["wall"], z_fl),
-        (g["r_bot"] - g["wall"], zl),
+        (g["r_bot"] - g["wall"], zl + LEG_LAND),  # short upright lands at the cone's two acute edges:
+        (g["r_bot"] - g["wall"], zl),  # no knife edge on the ground ring or at the flange's rim
         (g["r_bot"], zl),
+        (g["r_top"], zf - LEG_LAND),
         (g["r_top"], zf),
         (11.0, zf),
     ]
@@ -562,6 +582,7 @@ def grille_holes() -> list:
 
 BELLY_CHAMFER = 3.9  # 45 deg, from the sole up to the skirt
 BELLY_IN = P.GAP + 0.04  # the inside's offset from the plate: not on the carbon room's face (OCCT)
+BELLY_UNDER = 0.1  # how far under the carbon room's floor the inside's chamfer starts
 
 
 def _belly_section(y: float, inner: bool) -> Wire:
@@ -574,7 +595,9 @@ def _belly_section(y: float, inner: bool) -> Wire:
         tx = min(b - GEO.half_width(y, BELLY_IN), 3.0 * t)  # t / |n_x|: the wall's width in this section
         b_in = b - tx
         d = (tx + t) / 2**0.5  # the chamfer's inside, moved t along its true normal
-        z_w = max(P.Z_FOOT + c - tx + d, P.Z_FOOT + t + 0.05)
+        # the chamfer's inside tops out under the carbon room's floor: above it the room would bite a 0.1 mm
+        # ledge out of the chamfer all along the plate's edge (a bridge, and slivers no slicer mesh survives)
+        z_w = max(min(P.Z_FOOT + c - tx + d, -P.GAP - BELLY_UNDER), P.Z_FOOT + t + 0.05)
         x_s = max(min(b - c - d + t, b_in - 0.05), 0.05)
         half = [(b_in, P.Z_MID + 1.0), (b_in, z_w), (x_s, P.Z_FOOT + t), (0.0, P.Z_FOOT + t)]
     else:

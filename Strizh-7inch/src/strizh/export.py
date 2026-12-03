@@ -25,9 +25,18 @@ def _solid_files(part: Part, stem: Path, three_mf: Path | None = None):
     export_stl(part, str(stem.with_suffix(".stl")), tolerance=0.02, angular_tolerance=0.2)
     if three_mf is not None:
         three_mf.parent.mkdir(parents=True, exist_ok=True)
-        m = Mesher(unit=Unit.MM)
-        m.add_shape(part, linear_deflection=0.02, angular_deflection=0.2)
-        m.write(str(three_mf))
+        # OCCT's mesher now and then leaves a broken triangle on a spline face (the light pipe's front at
+        # 0.02 mm): lib3mf refuses it, so a finer, then a coarser mesh is tried before giving up
+        for lin, ang in ((0.02, 0.2), (0.01, 0.1), (0.05, 0.3)):
+            m = Mesher(unit=Unit.MM)
+            try:
+                m.add_shape(part, linear_deflection=lin, angular_deflection=ang)
+            except RuntimeError:
+                continue
+            m.write(str(three_mf))
+            break
+        else:
+            raise RuntimeError(f"no valid 3mf mesh for {three_mf.name}")
 
 
 def cut_files() -> list[dict]:

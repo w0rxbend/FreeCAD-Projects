@@ -19,13 +19,14 @@ TUBE_OD = 4.0
 TUBE_ID = 2.0
 COLLAR = (7.0, 1.5)  # diameter, thickness, sitting on the shell's outside
 TUBE_IN = 4.0  # how far it reaches into the shell
+COLLAR_AT = 1.4  # the tail's facet is oblique to the tube: the collar rests on it on its high side
 
 
 TIP = (5.6, 1.6)  # a bead at the tip: it finishes the tube and is the face it prints standing on
 
 
 def _tube(p0, d) -> object:
-    body = S.along(p0, d, -TUBE_IN, TUBE_LEN, TUBE_OD) + S.along(p0, d, 0.4, 0.4 + COLLAR[1], COLLAR[0])
+    body = S.along(p0, d, -TUBE_IN, TUBE_LEN, TUBE_OD) + S.along(p0, d, COLLAR_AT, COLLAR_AT + COLLAR[1], COLLAR[0])
     body = body + S.along(p0, d, TUBE_LEN - TIP[1], TUBE_LEN, TIP[0])
     return body - S.along(p0, d, -TUBE_IN - 1, TUBE_LEN + 1, TUBE_ID)
 

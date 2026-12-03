@@ -183,7 +183,8 @@ def skin_checks() -> list[Row]:
     rest += [p for n, (p, _c, _o) in G2.build().items() if not n.startswith("prop")]
     rest += list(GEO.parts().values())
     lowest_else = min(p.bounding_box().min.Z for p in rest)
-    window = (S.shell_top() & G2.eye()).bounding_box().min.Z
+    # the window is a hole: measure where its tunnel pierces the shell's wall, the lowest edge of the opening
+    window = ((S.TOP.solid() - S.TOP.cavity()) & G2.eye()).bounding_box().min.Z
     pipe = S.light_pipe().bounding_box().min.Z
     ok = max(lows) - ground < 1e-3 and lowest_else - ground >= 10.0
     rows.append(

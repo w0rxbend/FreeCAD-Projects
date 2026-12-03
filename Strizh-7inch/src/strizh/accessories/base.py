@@ -1,6 +1,6 @@
 """What every printed part of Strizh shares: the print rules, a few solids, and the checks.
 
-Printed in TPU 95A unless a part says otherwise; holes and fits are modelled at the size that
+Printed in PETG unless a part says otherwise; holes and fits are modelled at the size that
 comes out right on a 0.4 mm nozzle.
 """
 
