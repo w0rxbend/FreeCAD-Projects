@@ -450,16 +450,22 @@ def grille_holes() -> list:
 
 
 BELLY_CHAMFER = 3.9  # 45 deg, from the sole up to the skirt
+BELLY_IN = P.GAP + 0.04  # the inside's offset from the plate: not on the carbon room's face (OCCT)
 
 
 def _belly_section(y: float, inner: bool) -> Wire:
-    """Flat sole, 45 deg chamfer, straight skirt to the parting line; the inside is the same, T_SHELL in."""
+    """Flat sole, 45 deg chamfer, straight skirt to the parting line; the inside is T_SHELL in, along the
+    true normal: where the outline runs across the frame (nose, tail) the section's inset in x is wider."""
     b = GEO.half_width(y, P.GAP + P.T_SHELL)
     c = min(BELLY_CHAMFER, 0.6 * b)
     t = P.T_SHELL
     if inner:
-        k = t * (2**0.5 - 1)  # a 45 deg line moved t along its normal shifts t*(sqrt2 - 1) along each axis
-        half = [(b - t, P.Z_MID + 1.0), (b - t, P.Z_FOOT + c + k), (b - c - k, P.Z_FOOT + t), (0.0, P.Z_FOOT + t)]
+        tx = min(b - GEO.half_width(y, BELLY_IN), 3.0 * t)  # t / |n_x|: the wall's width in this section
+        b_in = b - tx
+        d = (tx + t) / 2**0.5  # the chamfer's inside, moved t along its true normal
+        z_w = max(P.Z_FOOT + c - tx + d, P.Z_FOOT + t + 0.05)
+        x_s = max(min(b - c - d + t, b_in - 0.05), 0.05)
+        half = [(b_in, P.Z_MID + 1.0), (b_in, z_w), (x_s, P.Z_FOOT + t), (0.0, P.Z_FOOT + t)]
     else:
         half = [(b, P.Z_MID), (b, P.Z_FOOT + c), (b - c, P.Z_FOOT), (0.0, P.Z_FOOT)]
     pts = [Vector(x, y, z) for x, z in half] + [Vector(-x, y, z) for x, z in reversed(half[:-1])]

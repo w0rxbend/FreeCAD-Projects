@@ -70,3 +70,12 @@ def test_every_printed_part_passes_and_nothing_clashes():
     assert not bad, bad
     assert not ACC.clashes()
     assert not [r for r in skin_checks() if not r[1]]
+
+
+def test_the_one_lollipop_clears_every_prop_disc():
+    from krapla import gear as G
+    from krapla.checks import overlap
+
+    lolly = G.lollipop()
+    assert len(lolly.solids()) == 1
+    assert all(overlap(lolly, G.keepout(xy)) < 1e-3 for xy in P.MOTORS.values())

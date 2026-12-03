@@ -33,7 +33,7 @@ def capacitor() -> Part:
 # the widest the cradle takes, a 22 mm analog camera (19 mm with its shims): width, ahead / behind the
 # side screws, lens diameter, lens length
 CAMERA = (22.0, 5.0, 9.0, 14.0, 12.0)
-CAM_PIVOT = (0.0, 51.0, 22.0)
+CAM_PIVOT = (0.0, 51.0, 21.4)  # low enough that the 20 deg tilt clears the flat ceiling behind the deck
 TILT = (20.0, 45.0)
 EYE = (12.5, 17.0, 5.0, -3.0, 32.0)  # the nose's window: half width, half height, corner radius, from / to
 
@@ -70,8 +70,9 @@ def lollipop() -> Part:
     from krapla import shell as S
 
     mouth, d = S.sma_axis()
+    s0 = P.SMA[4]  # it screws onto the bulkhead's thread, at the boss's outer face
     stem, head_d, head_t = LOLLIPOP
-    return S.along(mouth, d, 0.0, stem, 8.0) + S.along(mouth, d, stem, stem + head_t, head_d)
+    return S.along(mouth, d, s0, s0 + stem, 8.0) + S.along(mouth, d, s0 + stem, s0 + stem + head_t, head_d)
 
 
 def motor(xy) -> Part:
@@ -117,6 +118,7 @@ def build() -> dict[str, tuple[Part, str, float]]:
         "camera": (camera(), "camera", 1.0),
         "capacitor": (capacitor(), "battery", 1.0),
         "battery": (battery(), "battery", 1.0),
+        "lollipop": (lollipop(), "camera", 1.0),
     }
     for q, xy in P.MOTORS.items():
         out[f"motor_{q}"] = (motor(xy), "motor", 1.0)

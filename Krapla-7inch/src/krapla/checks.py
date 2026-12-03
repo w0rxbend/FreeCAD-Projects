@@ -14,7 +14,8 @@ ALUMINIUM = 2.7e-3
 PETG = 1.27e-3  # printed solid: an upper bound
 TPU = 1.21e-3
 MIN_WEB = 2.0
-MASS_LIMIT = 105.0  # g of carbon and standoffs: a 5 mm unibody 5" class frame, 235 mm, wide body
+MASS_LIMIT = 140.0  # g of carbon and standoffs: the 5" engine allowed 105 g; a 7" with 145 mm arms and a
+# 290 mm wheelbase carries ~30 % more plate. Typical open 7" long-range frames run 140-180 g of carbon.
 
 
 def overlap(a, b) -> float:
@@ -149,12 +150,13 @@ def skin_checks() -> list[Row]:
     from krapla import shell as S
 
     worst = {}
-    for name, part, zs in (
-        ("shell_top", S.shell_top(), (6.0, 12.0, 18.0, 24.0)),
-        ("shell_belly", S.shell_belly(), (0.5, -1.0)),
+    # the belly's probes stay off the arms' roots (y 11-45 either way), where its wall gives way to the sleeves
+    for name, part, ys, zs in (
+        ("shell_top", S.shell_top(), (-40.0, -30.0, 25.0, 35.0), (6.0, 12.0, 18.0, 24.0)),
+        ("shell_belly", S.shell_belly(), (-60.0, -5.0, 5.0, 55.0), (0.5, -1.0)),
     ):
         best = float("inf")
-        for y in (-40.0, -30.0, 25.0, 35.0):
+        for y in ys:
             for z in zs:
                 hit = part & (Pos(0, y, z) * Box(90, 0.01, 0.01))
                 for sol in hit.solids() if hit is not None else []:

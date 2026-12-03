@@ -26,7 +26,7 @@ def build() -> list[Accessory]:
         part = part - cyl(*xy, z0 - 1, z0 + t + 1, D_PILOT)
     # for a 19 mm camera: a pair of soft shims, one inside each cheek
     shim_t = (G.CAMERA[0] - 19.0) / 2
-    shim = box(IN - shim_t, Y[0] + 1, z0 + t + 1, IN, Y[1] - 1, top - 1)
+    shim = box(IN - shim_t, Y[0] + 1, z0 + t + 1, IN, Y[1] - 1, top)  # 1.7 mm of web over the pivot hole
     shim = shim - Pos(0, G.CAM_PIVOT[1], G.CAM_PIVOT[2]) * Cylinder(
         P.D_M2 / 2 + 0.2, 2 * (IN + T + 1), rotation=(0, 90, 0)
     )

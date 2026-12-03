@@ -118,6 +118,8 @@ def _color(group: str, name: str):
     for key in ("motor", "prop", "battery", "camera"):
         if name.startswith(key):
             return PALETTE[key]
+    if name == "lollipop":
+        return PALETTE["camera"]
     return PALETTE["pcb"]
 
 

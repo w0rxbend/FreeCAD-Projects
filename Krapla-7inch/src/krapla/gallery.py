@@ -142,7 +142,7 @@ def gallery_md() -> Path:
         return f"### {title}\n\n![{title}](renders/{rel})\n"
 
     parts = [
-        '# Krapla 5" — галерея\n',
+        '# Krapla 7" — галерея\n',
         img("hero.png", "Зібрана, спереду"),
         img("complete_rear.png", "Ззаду"),
         img("nose.png", "Ніс: вікно камери"),

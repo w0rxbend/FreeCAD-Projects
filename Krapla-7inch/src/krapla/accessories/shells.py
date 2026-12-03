@@ -33,9 +33,9 @@ def build() -> list[Accessory]:
             S.sleeve(FIRST, False),
             qty=4,
             instances=tuple(S.sleeve(q, False) for q in REST),
-            bridges=1000.0,
+            bridges=1600.0,  # the wire channel's ceiling: spans the arm + 0.6 mm (14.6-24.6 mm), ~80 mm long
             overhang=40.0,
-            notes="усередині — канал для дротів мотора",
+            notes="усередині — канал для дротів мотора; стеля каналу — міст 14.6–24.6 мм",
         ),
         Accessory(
             "sleeve_bottom",
@@ -44,7 +44,7 @@ def build() -> list[Accessory]:
             bed=(0, 0, 1),
             qty=4,
             instances=tuple(S.sleeve(q, True) for q in REST),
-            bridges=1150.0,
+            bridges=1780.0,  # its face on the arm's underside: the same 14.6-24.6 mm span
             overhang=40.0,
         ),
         Accessory(
@@ -53,7 +53,7 @@ def build() -> list[Accessory]:
             S.pod_top(FIRST),
             qty=4,
             instances=tuple(S.pod_top(q) for q in REST),
-            bridges=140.0,
+            bridges=155.0,  # the 1.1 mm ring over the motor's pad and the wire channel's end
             overhang=20.0,
         ),
         Accessory(
