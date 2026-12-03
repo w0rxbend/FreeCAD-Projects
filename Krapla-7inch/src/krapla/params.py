@@ -2,8 +2,8 @@
 +Z up, Z = 0 the underside of the carbon plate.
 
 A 7" long-range frame sized round a 30.5 stack, an analog VTX (Rush Tank Max Solo class) with one SMA
-pigtail and one lollipop, a 19-22 mm analog camera, a receiver and a big capacitor. The skeleton is carbon: one 5 mm plate (body, four arms, motor pads) and a 2 mm deck on
-four standoffs.
+pigtail and one lollipop, a 19-22 mm analog camera, a receiver and a big capacitor.
+The skeleton is carbon: one 5 mm plate (body, four arms, motor pads) and a 2 mm deck on four standoffs.
 Everything you see is printed: the plate's mid-plane Z_MID is the parting line, and every shell sits on
 it, the upper ones from above, the lower ones from below, each printed standing on that rim.
 """
