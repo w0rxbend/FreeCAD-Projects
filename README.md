@@ -10,6 +10,7 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 
 | | Рама | Клас | База | Пропи | Головна ідея |
 |---|---|---|---|---|---|
+| <img src="Koral-5inch/exports/renders/hero.png" width="220"> | [**Koral 5"**](Koral-5inch/) | 5", повністю друкована | 222 мм | 5.1" | Біонічний юнібоді з PA-CF: промені-таври з вікнами-краплями, арки переходять у ніжки з TPU-наконечниками; міцність розрахована, друк без підтримок |
 | <img src="Strizh-7inch/exports/renders/hero.png" width="220"> | [**Strizh 7"**](Strizh-7inch/) | 7" в обшивці, «камерний дрон» | 290 мм | 7" | Низький гранований графітовий корпус, помаранчеві рукави, світлова смуга на носі, короткі ніжки; аналоговий VTX, один «льодяник», камера 19–22 мм |
 | <img src="Skat-7inch/exports/renders/hero.png" width="220"> | [**Skat 7"**](Skat-7inch/) | 7" в обшивці, «скат» | 290 мм | 7" | Гранований білий корпус з гострим ребром, рукави-«крила», чотири ніжки, бірюзові акценти; аналоговий VTX, один «льодяник», камера 19–22 мм |
 | <img src="Krapla-7inch/exports/renders/hero.png" width="220"> | [**Krapla 7"**](Krapla-7inch/) | 7" в обшивці, «крапля» | 290 мм | 7" | Перлина, збільшена до 7": гладка біла «галька», жодного гвинта на виду; аналоговий VTX, один «льодяник», камера 19–22 мм |
@@ -29,6 +30,18 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 | <img src="Zhalo-5inch/exports/renders/hero.png" width="220"> | [**Zhalo 5"**](Zhalo-5inch/) | 5" у «бджолиному» стилі | 225 мм | 5.1" | Перша рама репо: SpeedyBee F405, аналоговий VTX, TPU-аксесуари |
 
 ## Галерея
+
+### Koral 5" — повністю друкована 5", біонічний стиль
+
+[README](Koral-5inch/README.md) · [повна галерея](Koral-5inch/exports/GALLERY.md)
+
+<img src="Koral-5inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Koral-5inch/exports/renders/frame.png" width="240"><br><sub>Рама без електроніки</sub></td>
+<td align="center"><img src="Koral-5inch/exports/renders/frame_low.png" width="240"><br><sub>Арки й ніжки збоку</sub></td>
+<td align="center"><img src="Koral-5inch/exports/renders/print_plate.png" width="240"><br><sub>На столі принтера</sub></td>
+</tr></table>
 
 ### Strizh 7" — 7" у стилі камерного дрона
 

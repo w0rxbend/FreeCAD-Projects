@@ -1,0 +1,23 @@
+Layout (prop keepout radius 67.25 mm; battery 35 x 75 on top)
+                                                  X      Y   diag  gap L-R  gap F-R    arm   batt  roll I pitch I
+true X, tip gap 20                             74.8   74.8  211.4     20.0     20.0   69.6    3.6    0.91    0.91
+true X, tip gap 27.5 (Koral)                   78.5   78.5  222.0     27.5     27.5   74.9    8.7    1.00    1.00
+true X, tip gap 35                             82.2   82.2  232.6     35.0     35.0   80.2   14.0    1.10    1.10
+wide X (Lebid rule: 15 mm nose channel)        82.2   74.8  222.3     35.0     20.0   75.0   10.0    1.10    0.91
+stretched X                                    74.8   82.2  222.3     20.0     35.0   75.0    7.9    0.91    1.10
+
+Arm, keel wall to motor pad; load on the motor axis; E 4.2 GPa, strength 60 MPa, tip mass 40 g
+                                                         g   k up  k side   F up  F side    Hz
+flat plank 5 mm, same outline (picture 1)             11.9   11.8   579.8    160    1141    84
+flat plank 7.9 mm: Koral's vertical strength          18.8   47.3   920.8    404    1813   164
+Lebid-style plan truss 15 -> 8 mm, same strength      13.6   63.0  1025.0    404    1812   192
+Koral, web without windows                             9.8  204.7   304.0    429     601   350
+Koral as built: flange + web + chord, windows          8.4  191.8   291.2    404     601   340
+
+Printed layers (the unibody prints upside down: every horizontal plane is a layer bond)
+  web, layer-bond shear: 3.30 MPa per 100 N at the motor; reaches 18 MPa at 545 N
+  chord: steepest 25 deg before the pad; its lines resolved across the layers reach 25 MPa at 1164 N at the motor
+  foot, sideways (across the arm), shin across its layers: 97 N
+  foot, fore-aft (along the arm), shin alone: 130 N
+  foot, straight up (landing), the arm at 60 MPa: 322 N
+  motor screw pulling through the 5 mm pad: 1555 N per screw

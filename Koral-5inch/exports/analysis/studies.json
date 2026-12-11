@@ -1,0 +1,142 @@
+{
+ "model": "Euler-Bernoulli cantilever from the keel wall to the motor pad; motor layout by prop discs",
+ "E_MPa": 4200.0,
+ "strength_MPa": 60.0,
+ "strength_across_layers_MPa": 25.0,
+ "layer_shear_MPa": 18.0,
+ "density_g_cm3": 1.2,
+ "tip_mass_g": 40.0,
+ "arms": [
+  {
+   "name": "flat plank 5 mm, same outline (picture 1)",
+   "mass": 11.859822243791822,
+   "k_vertical": 11.810335779298127,
+   "k_side": 579.7544805688163,
+   "f_vertical": 160.20965587037054,
+   "f_side": 1141.261431967745,
+   "freq": 83.55920541188033
+  },
+  {
+   "name": "flat plank 7.9 mm: Koral's vertical strength",
+   "mass": 18.835537395995676,
+   "k_vertical": 47.31095911277011,
+   "k_side": 920.7547107180461,
+   "f_vertical": 404.099542738327,
+   "f_side": 1812.5290530124548,
+   "freq": 164.06685377404625
+  },
+  {
+   "name": "Lebid-style plan truss 15 -> 8 mm, same strength",
+   "mass": 13.578051220424774,
+   "k_vertical": 63.04862667737747,
+   "k_side": 1025.0224791985677,
+   "f_vertical": 404.0995427372611,
+   "f_side": 1812.0464362558453,
+   "freq": 192.14144529662664
+  },
+  {
+   "name": "Koral, web without windows",
+   "mass": 9.826694843787386,
+   "k_vertical": 204.70991084590557,
+   "k_side": 304.0256693442,
+   "f_vertical": 428.88006556623935,
+   "f_side": 600.8646336628414,
+   "freq": 349.8805156873784
+  },
+  {
+   "name": "Koral as built: flange + web + chord, windows",
+   "mass": 8.352774690638446,
+   "k_vertical": 191.8094887254651,
+   "k_side": 291.2276484703249,
+   "f_vertical": 404.09954273726134,
+   "f_side": 600.8646336628414,
+   "freq": 340.0998246342999
+  }
+ ],
+ "layout": [
+  {
+   "name": "true X, tip gap 20",
+   "x": 74.75,
+   "y": 74.75,
+   "diagonal": 211.4249275747777,
+   "gap_side": 20.0,
+   "gap_fore_aft": 20.0,
+   "arm": 69.59855155946877,
+   "battery_clear": 3.551720329725228,
+   "roll_inertia": 0.9067406385654591,
+   "pitch_inertia": 0.9067406385654591,
+   "same_arms": true
+  },
+  {
+   "name": "true X, tip gap 27.5 (Koral)",
+   "x": 78.5,
+   "y": 78.5,
+   "diagonal": 222.03152929257593,
+   "gap_side": 27.5,
+   "gap_fore_aft": 27.5,
+   "arm": 74.90185241836788,
+   "battery_clear": 8.74829930005184,
+   "roll_inertia": 1.0,
+   "pitch_inertia": 1.0,
+   "same_arms": true
+  },
+  {
+   "name": "true X, tip gap 35",
+   "x": 82.25,
+   "y": 82.25,
+   "diagonal": 232.63813101037414,
+   "gap_side": 35.0,
+   "gap_fore_aft": 35.0,
+   "arm": 80.20515327726699,
+   "battery_clear": 13.959116371612254,
+   "roll_inertia": 1.0978234411132297,
+   "pitch_inertia": 1.0978234411132297,
+   "same_arms": true
+  },
+  {
+   "name": "wide X (Lebid rule: 15 mm nose channel)",
+   "x": 82.25,
+   "y": 74.75,
+   "diagonal": 222.28472732061462,
+   "gap_side": 35.0,
+   "gap_fore_aft": 20.0,
+   "arm": 75.02845143238723,
+   "battery_clear": 9.950234270047645,
+   "roll_inertia": 1.0978234411132297,
+   "pitch_inertia": 0.9067406385654591,
+   "same_arms": false
+  },
+  {
+   "name": "stretched X",
+   "x": 74.75,
+   "y": 82.25,
+   "diagonal": 222.28472732061462,
+   "gap_side": 20.0,
+   "gap_fore_aft": 35.0,
+   "arm": 75.02845143238723,
+   "battery_clear": 7.91446862119065,
+   "roll_inertia": 0.9067406385654591,
+   "pitch_inertia": 1.0978234411132297,
+   "same_arms": false
+  }
+ ],
+ "chosen_arm": {
+  "name": "Koral as built: flange + web + chord, windows",
+  "mass": 8.352774690638446,
+  "k_vertical": 191.8094887254651,
+  "k_side": 291.2276484703249,
+  "f_vertical": 404.09954273726134,
+  "f_side": 600.8646336628414,
+  "freq": 340.0998246342999
+ },
+ "layers": {
+  "web_shear_per_n": 0.033028688095104314,
+  "f_web_shear": 544.9807739311345,
+  "chord_slope": 25.174382924301938,
+  "f_chord_cross": 1163.7348828947286,
+  "f_foot_side": 97.18748366824917,
+  "f_foot_fore_aft": 130.46158390696198,
+  "f_foot_up": 322.2939741201188,
+  "pad_pull_through": 1555.0883635269474
+ }
+}

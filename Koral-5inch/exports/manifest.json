@@ -1,0 +1,139 @@
+{
+ "name": "Koral 5-inch",
+ "units": "mm",
+ "datum": "origin = centre of the stack; +X right, +Y front, +Z up; Z = 0 the flat top of the unibody",
+ "layout": "true X",
+ "motors": {
+  "front_right": [
+   78.5,
+   78.5
+  ],
+  "front_left": [
+   -78.5,
+   78.5
+  ],
+  "rear_right": [
+   78.5,
+   -78.5
+  ],
+  "rear_left": [
+   -78.5,
+   -78.5
+  ]
+ },
+ "diagonal": 222.0,
+ "prop": {
+  "diameter": 129.5,
+  "margin": 2.5,
+  "tip_gap": 27.5
+ },
+ "heights_z": {
+  "deck_top": 0.0,
+  "keel_bottom": -31.0,
+  "foot": -36.0,
+  "ground": -38.5
+ },
+ "arm": {
+  "name": "Koral as built: flange + web + chord, windows",
+  "mass": 8.4,
+  "k_vertical": 191.8,
+  "k_side": 291.2,
+  "f_vertical": 404.1,
+  "f_side": 600.9,
+  "freq": 340.1
+ },
+ "frame": [
+  {
+   "part": "unibody",
+   "material": "PA-CF (PETG-CF works, ~30 % softer; see README)",
+   "volume_cm3": 83.49,
+   "mass_g_solid": 100.2,
+   "size_mm": [
+    192.6,
+    192.6,
+    36.0
+   ],
+   "orientation": "as exported: upside down, on the flat top (deck, arms, motor pads)"
+  },
+  {
+   "part": "belly",
+   "material": "PA-CF (PETG-CF works, ~30 % softer; see README)",
+   "volume_cm3": 7.26,
+   "mass_g_solid": 8.7,
+   "size_mm": [
+    54.3,
+    88.0,
+    2.0
+   ],
+   "orientation": "as exported: flat"
+  }
+ ],
+ "frame_mass_g": 108.9,
+ "printed": [
+  {
+   "part": "leg_tip",
+   "title": "\u041c'\u044f\u043a\u0438\u0439 \u043d\u0430\u043a\u043e\u043d\u0435\u0447\u043d\u0438\u043a \u043d\u043e\u0433\u0438",
+   "qty": 4,
+   "material": "TPU 95A",
+   "volume_cm3": 0.55,
+   "size_mm": [
+    13.3,
+    13.3,
+    8.0
+   ],
+   "hardware": "",
+   "notes": "TPU 95A, 4 \u0448\u0442; \u043d\u0430\u0442\u044f\u0433\u043d\u0443\u0442\u0438 \u043d\u0430 \u043d\u043e\u0433\u0443, \u043a\u0440\u0430\u043f\u043b\u044f CA; \u043f\u0456\u0434\u043e\u0448\u0432\u0430 \u0432\u043d\u0438\u0437 \u043d\u0430 \u0441\u0442\u043e\u043b\u0456",
+   "in_assembly": true
+  },
+  {
+   "part": "battery_pad",
+   "title": "\u0410\u043d\u0442\u0438\u043a\u043e\u0432\u0437\u043d\u0438\u0439 \u043c\u0430\u0442 \u0431\u0430\u0442\u0430\u0440\u0435\u0457",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 4.4,
+   "size_mm": [
+    33.0,
+    72.0,
+    2.0
+   ],
+   "hardware": "",
+   "notes": "TPU 95A; \u043f\u0440\u0438\u043a\u043b\u0435\u0457\u0442\u0438 \u043d\u0430 \u0434\u0435\u043a\u0443, \u043a\u0430\u043d\u0430\u0432\u043a\u0438 \u0434\u043e \u0431\u0430\u0442\u0430\u0440\u0435\u0457",
+   "in_assembly": true
+  },
+  {
+   "part": "camera_plate",
+   "title": "\u041c'\u044f\u043a\u0430 \u0448\u0430\u0439\u0431\u0430 \u043a\u0430\u043c\u0435\u0440\u0438",
+   "qty": 2,
+   "material": "TPU 95A",
+   "volume_cm3": 0.31,
+   "size_mm": [
+    17.0,
+    17.0,
+    1.4
+   ],
+   "hardware": "",
+   "notes": "TPU 95A, 2 \u0448\u0442; \u043c\u0456\u0436 \u043a\u0430\u043c\u0435\u0440\u043e\u044e \u0439 \u0449\u043e\u043a\u043e\u044e, \u043d\u0430 \u0431\u0456\u0447\u043d\u0438\u0439 \u0433\u0432\u0438\u043d\u0442 M2",
+   "in_assembly": true
+  },
+  {
+   "part": "antenna_tube",
+   "title": "\u0422\u0440\u0443\u0431\u043a\u0430 \u0430\u043d\u0442\u0435\u043d\u0438 \u043f\u0440\u0438\u0439\u043c\u0430\u0447\u0430",
+   "qty": 1,
+   "material": "TPU 95A",
+   "volume_cm3": 0.93,
+   "size_mm": [
+    9.0,
+    24.6,
+    51.2
+   ],
+   "hardware": "",
+   "notes": "TPU 95A; \u0437\u043d\u0438\u0437\u0443 \u043a\u0440\u0456\u0437\u044c \u0434\u0435\u043a\u0443 \u0445\u0432\u043e\u0441\u0442\u0430, \u043a\u043e\u043c\u0456\u0440\u0435\u0446\u044c \u043f\u0456\u0434 \u0434\u0435\u043a\u043e\u044e; \u043a\u043e\u0430\u043a\u0441\u0456\u0430\u043b \u0430\u043d\u0442\u0435\u043d\u0438 ELRS \u0443\u0441\u0435\u0440\u0435\u0434\u0438\u043d\u0456",
+   "in_assembly": true
+  }
+ ],
+ "accessory_clashes": [],
+ "freecad": {
+  "objects": 29,
+  "gui": 1
+ }
+}
