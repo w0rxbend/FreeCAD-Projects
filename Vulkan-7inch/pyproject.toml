@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vulkan"
+version = "0.1.0"
+description = "Vulkan 7-inch: basalt cyber-mech hexagonal armor, magma-orange cooling gills, 7 mm arms on 3 mm base plate"
+requires-python = ">=3.12,<3.13"
+dependencies = ["build123d>=0.9", "numpy>=1.26", "ezdxf>=1.3"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6", "vtk>=9.3", "pillow>=10", "scipy>=1.13"]
+
+[project.scripts]
+vulkan = "vulkan.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vulkan"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

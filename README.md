@@ -10,6 +10,16 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 
 | | Рама | Клас | База | Пропи | Головна ідея |
 |---|---|---|---|---|---|
+| <img src="Valkyria-7inch/exports/renders/hero.png" width="220"> | [**Valkyria 7"**](Valkyria-7inch/) | 7" перехоплювач, Deadcat | 305.1 мм | 7" | Перлинно-білий крилатий канопі з гранями «чайка», аметистові напливи й подвійні хвостові вінглети, моноліт **6 мм** (871 Н ↑) |
+| <img src="Borsuk-7inch/exports/renders/hero.png" width="220"> | [**Borsuk 7"**](Borsuk-7inch/) | 7" ралі-рейд «Дакар» | 306.0 мм | 7" | Пісочний ралійний корпус із розширювачами арок, силовий «кенгурятник», 360° кільця моторів, змінні бронепромені **8 мм** (1341 Н ↑, 206 Гц) |
+| <img src="Mriya-7inch/exports/renders/hero.png" width="220"> | [**Mriya 7"**](Mriya-7inch/) | 7" дальній круїзер, Wide-X | 311.3 мм | 7" | Перлинно-кремовий лонг-рейндж із блакитними боковими гондолами, золотою хвостовою аркою GPS/SMA, змінні промені **6.5 мм** (1020 Н ↑) |
+| <img src="Yastrub-7inch/exports/renders/hero.png" width="220"> | [**Yastrub 7"**](Yastrub-7inch/) | 7" кінодрон Pro, Deadcat | 304.6 мм | 7" | Титаново-сріблястий двоярусний студійний корпус, майданчик під екшн-камеру, бірюзові акценти, посадкові лижі, **6 мм** Deadcat без пропів у кадрі |
+| <img src="Vulkan-7inch/exports/renders/hero.png" width="220"> | [**Vulkan 7"**](Vulkan-7inch/) | 7" кібер-мех бронекорпус | 306.0 мм | 7" | Базальтова гранчаста кібер-броня, вогняно-помаранчеві жабра й чашки моторів, змінні промені **7 мм** на **3 мм** базі (1213 Н ↑, 181 Гц) |
+| <img src="Komet-7inch/exports/renders/hero.png" width="220"> | [**Komet 7"**](Komet-7inch/) | 7" швидкісний монокок, Stretched-X | 306.9 мм | 7" | Кобальтовий обтічний корпус, бірюзова світлова смуга на носі, хвостове сопло охолодження VTX, моноліт **6 мм** Stretched-X (838 Н ↑) |
+| <img src="Grifon-7inch/exports/renders/hero.png" width="220"> | [**Grifon 7"**](Grifon-7inch/) | 7" експедиційна екзо-броня | 306.0 мм | 7" | Оливковий бронекорпус, захисні дуги каркаса безпеки, носовий бампер, високі опори 23.5 мм, змінні промені **7 мм** (1166 Н ↑, 179 Гц) |
+| <img src="Kobzar-7inch/exports/renders/hero.png" width="220"> | [**Kobzar 7"**](Kobzar-7inch/) | 7" GT-купе суперкар, Wide-X | 302.9 мм | 7" | Малиново-червоний GT-кузов із жабрами, сріблястий передній сплітер, заднє антикрило-щогла антен, змінні промені **6 мм** (870 Н ↑) |
+| <img src="Berkut-7inch/exports/renders/hero.png" width="220"> | [**Berkut 7"**](Berkut-7inch/) | 7" стелс-перехоплювач, Deadcat | 304.0 мм | 7" | Графітовий стелс-корпус із гострим ребром (chine), V-подібний хвіст, золоті акценти, моноліт **6.5 мм** Deadcat (1032 Н ↑) |
+| <img src="Buran-7inch/exports/renders/hero.png" width="220"> | [**Buran 7"**](Buran-7inch/) | 7" аерокосмічний орбітер | 300.0 мм | 7" | Білий обтічник орбітера з вермільйоновими термо-смугами, чорний піддон, хвостовий кіль GPS/SMA, посадкові лижі, змінні промені **6 мм** (882 Н ↑) |
 | <img src="Koral-5inch/exports/renders/hero.png" width="220"> | [**Koral 5"**](Koral-5inch/) | 5", повністю друкована | 222 мм | 5.1" | Біонічний юнібоді з PA-CF: промені-таври з вікнами-краплями, арки переходять у ніжки з TPU-наконечниками; міцність розрахована, друк без підтримок |
 | <img src="Strizh-7inch/exports/renders/hero.png" width="220"> | [**Strizh 7"**](Strizh-7inch/) | 7" в обшивці, «камерний дрон» | 290 мм | 7" | Низький гранований графітовий корпус, помаранчеві рукави, світлова смуга на носі, короткі ніжки; аналоговий VTX, один «льодяник», камера 19–22 мм |
 | <img src="Skat-7inch/exports/renders/hero.png" width="220"> | [**Skat 7"**](Skat-7inch/) | 7" в обшивці, «скат» | 290 мм | 7" | Гранований білий корпус з гострим ребром, рукави-«крила», чотири ніжки, бірюзові акценти; аналоговий VTX, один «льодяник», камера 19–22 мм |
@@ -30,6 +40,126 @@ DXF/STEP для різки карбону (крім Lebid — вона вся д
 | <img src="Zhalo-5inch/exports/renders/hero.png" width="220"> | [**Zhalo 5"**](Zhalo-5inch/) | 5" у «бджолиному» стилі | 225 мм | 5.1" | Перша рама репо: SpeedyBee F405, аналоговий VTX, TPU-аксесуари |
 
 ## Галерея
+
+### Valkyria 7" — 7" крилатий перехоплювач (Deadcat, 6 мм моноліт)
+
+[README](Valkyria-7inch/README.md) · [повна галерея](Valkyria-7inch/exports/GALLERY.md)
+
+<img src="Valkyria-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Valkyria-7inch/exports/renders/skin.png" width="240"><br><sub>Корпус без електроніки</sub></td>
+<td align="center"><img src="Valkyria-7inch/exports/renders/xray.png" width="240"><br><sub>Каркас крізь обшивку</sub></td>
+<td align="center"><img src="Valkyria-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Borsuk 7" — 7" ралі-рейд «Дакар» (8 мм бронепромені)
+
+[README](Borsuk-7inch/README.md) · [повна галерея](Borsuk-7inch/exports/GALLERY.md)
+
+<img src="Borsuk-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Borsuk-7inch/exports/renders/skin.png" width="240"><br><sub>Корпус і кенгурятник</sub></td>
+<td align="center"><img src="Borsuk-7inch/exports/renders/xray.png" width="240"><br><sub>8 мм сендвіч-каркас</sub></td>
+<td align="center"><img src="Borsuk-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Mriya 7" — 7" дальній катамаран-круїзер (Wide-X, 6.5 мм сендвіч)
+
+[README](Mriya-7inch/README.md) · [повна галерея](Mriya-7inch/exports/GALLERY.md)
+
+<img src="Mriya-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Mriya-7inch/exports/renders/skin.png" width="240"><br><sub>Корпус із гондолами</sub></td>
+<td align="center"><img src="Mriya-7inch/exports/renders/xray.png" width="240"><br><sub>6.5 мм сендвіч-каркас</sub></td>
+<td align="center"><img src="Mriya-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Yastrub 7" — 7" кінодрон Pro Deadcat (6 мм сендвіч)
+
+[README](Yastrub-7inch/README.md) · [повна галерея](Yastrub-7inch/exports/GALLERY.md)
+
+<img src="Yastrub-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Yastrub-7inch/exports/renders/skin.png" width="240"><br><sub>Студійний корпус і кріплення камери</sub></td>
+<td align="center"><img src="Yastrub-7inch/exports/renders/xray.png" width="240"><br><sub>Deadcat каркас</sub></td>
+<td align="center"><img src="Yastrub-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Vulkan 7" — 7" кібер-мех бронекорпус (7 мм сендвіч на 3 мм базі)
+
+[README](Vulkan-7inch/README.md) · [повна галерея](Vulkan-7inch/exports/GALLERY.md)
+
+<img src="Vulkan-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Vulkan-7inch/exports/renders/skin.png" width="240"><br><sub>Кібер-броня й магма-жабра</sub></td>
+<td align="center"><img src="Vulkan-7inch/exports/renders/xray.png" width="240"><br><sub>7 мм сендвіч-каркас</sub></td>
+<td align="center"><img src="Vulkan-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Komet 7" — 7" швидкісний монокок (Stretched-X, 6 мм моноліт)
+
+[README](Komet-7inch/README.md) · [повна галерея](Komet-7inch/exports/GALLERY.md)
+
+<img src="Komet-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Komet-7inch/exports/renders/skin.png" width="240"><br><sub>Кобальтовий монокок і візор</sub></td>
+<td align="center"><img src="Komet-7inch/exports/renders/complete_rear.png" width="240"><br><sub>Хвостове сопло VTX</sub></td>
+<td align="center"><img src="Komet-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Grifon 7" — 7" експедиційна екзо-броня (7 мм сендвіч)
+
+[README](Grifon-7inch/README.md) · [повна галерея](Grifon-7inch/exports/GALLERY.md)
+
+<img src="Grifon-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Grifon-7inch/exports/renders/skin.png" width="240"><br><sub>Екзо-броня, дуги й бампер</sub></td>
+<td align="center"><img src="Grifon-7inch/exports/renders/xray.png" width="240"><br><sub>7 мм каркас</sub></td>
+<td align="center"><img src="Grifon-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Kobzar 7" — 7" GT-купе суперкар (Wide-X, 6 мм сендвіч)
+
+[README](Kobzar-7inch/README.md) · [повна галерея](Kobzar-7inch/exports/GALLERY.md)
+
+<img src="Kobzar-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Kobzar-7inch/exports/renders/skin.png" width="240"><br><sub>GT-кузов, сплітер і антикрило</sub></td>
+<td align="center"><img src="Kobzar-7inch/exports/renders/xray.png" width="240"><br><sub>6 мм Wide-X каркас</sub></td>
+<td align="center"><img src="Kobzar-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Berkut 7" — 7" стелс-перехоплювач (Deadcat, 6.5 мм моноліт)
+
+[README](Berkut-7inch/README.md) · [повна галерея](Berkut-7inch/exports/GALLERY.md)
+
+<img src="Berkut-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Berkut-7inch/exports/renders/skin.png" width="240"><br><sub>Стелс-корпус і V-хвіст</sub></td>
+<td align="center"><img src="Berkut-7inch/exports/renders/xray.png" width="240"><br><sub>6.5 мм моноліт Deadcat</sub></td>
+<td align="center"><img src="Berkut-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
+
+### Buran 7" — 7" аерокосмічний орбітер (6 мм сендвіч)
+
+[README](Buran-7inch/README.md) · [повна галерея](Buran-7inch/exports/GALLERY.md)
+
+<img src="Buran-7inch/exports/renders/hero.png" width="720">
+
+<table><tr>
+<td align="center"><img src="Buran-7inch/exports/renders/skin.png" width="240"><br><sub>Корпус орбітера й лижі</sub></td>
+<td align="center"><img src="Buran-7inch/exports/renders/xray.png" width="240"><br><sub>6 мм сендвіч-каркас</sub></td>
+<td align="center"><img src="Buran-7inch/exports/renders/frame_exploded.png" width="240"><br><sub>Розібрана</sub></td>
+</tr></table>
 
 ### Koral 5" — повністю друкована 5", біонічний стиль
 

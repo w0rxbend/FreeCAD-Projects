@@ -1,0 +1,89 @@
+{
+ "model": "Euler-Bernoulli cantilever from clamp exit to motor; prop discs against shell footprint",
+ "E_MPa": 60000.0,
+ "strength_MPa": 600.0,
+ "tip_mass_g": 62.0,
+ "arms": [
+  {
+   "name": "uniform 14 mm, 6 mm",
+   "mass": 13.280400000000165,
+   "k_vertical": 42.74360685090024,
+   "k_side": 232.7151928549014,
+   "f_vertical": 494.11764705882354,
+   "f_side": 1152.9411764705883,
+   "freq": 128.87664793526744
+  },
+  {
+   "name": "uniform 18 mm, 6 mm",
+   "mass": 17.074800000000213,
+   "k_vertical": 54.95606595115747,
+   "k_side": 494.6045935604172,
+   "f_vertical": 635.2941176470588,
+   "f_side": 1905.8823529411766,
+   "freq": 145.12223156555146
+  },
+  {
+   "name": "uniform 25 mm, 6 mm",
+   "mass": 23.7150000000003,
+   "k_vertical": 76.3278693766076,
+   "k_side": 1325.1366211216598,
+   "f_vertical": 882.3529411764706,
+   "f_side": 3676.470588235294,
+   "freq": 169.0029602294062
+  },
+  {
+   "name": "taper 25 -> 15 mm, 5 mm",
+   "mass": 13.438514896263381,
+   "k_vertical": 33.463128807404935,
+   "k_side": 436.0502533312613,
+   "f_vertical": 612.7450980392155,
+   "f_side": 1841.3118385429486,
+   "freq": 113.99755831906204
+  },
+  {
+   "name": "taper 25 -> 15 mm, 6 mm (Buran)",
+   "mass": 16.12621787551606,
+   "k_vertical": 57.824286579195736,
+   "k_side": 523.2603039975135,
+   "f_vertical": 882.3529411764704,
+   "f_side": 2209.5742062515383,
+   "freq": 149.11814001599117
+  }
+ ],
+ "wheelbase": [
+  {
+   "wheelbase": 284.0,
+   "tip_gap": 23.01832585697946,
+   "body_clearance": -12.001441372014137
+  },
+  {
+   "wheelbase": 290.0,
+   "tip_gap": 27.26096654409875,
+   "body_clearance": -9.366252485470108
+  },
+  {
+   "wheelbase": 300.0,
+   "tip_gap": 34.332034355964225,
+   "body_clearance": -4.922709821389825
+  },
+  {
+   "wheelbase": 304.0,
+   "tip_gap": 37.16046148071041,
+   "body_clearance": -3.129018740510497
+  },
+  {
+   "wheelbase": 312.0,
+   "tip_gap": 42.81731573020281,
+   "body_clearance": 0.48333678531095936
+  }
+ ],
+ "chosen_arm": {
+  "name": "taper 25 -> 15 mm, 6 mm (Buran)",
+  "mass": 16.12621787551606,
+  "k_vertical": 57.824286579195736,
+  "k_side": 523.2603039975135,
+  "f_vertical": 882.3529411764704,
+  "f_side": 2209.5742062515383,
+  "freq": 149.11814001599117
+ }
+}

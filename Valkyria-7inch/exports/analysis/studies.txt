@@ -1,0 +1,9 @@
+layout: deadcat, wheelbase: 305.1 mm, min prop tip gap: 28.5 mm
+
+arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
+-----------------------------------------------------------------------------------
+uniform 14 mm, 6 mm                       14.0   36.6   199.0    469    1094    119
+uniform 18 mm, 6 mm                       18.0   47.0   423.0    603    1809    134
+uniform 26 mm, 6 mm                       26.0   67.9  1274.8    871    3775    159
+taper 26 -> 14.5 mm, 5 mm                 14.2   29.2   386.1    605    1758    106
+taper 26 -> 14.5 mm, 6 mm (Valkyria-7inch)  17.0   50.5   463.3    871    2110    139

@@ -1,0 +1,9 @@
+layout: true_x, wheelbase: 306.0 mm, min prop tip gap: 38.6 mm
+
+arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
+-----------------------------------------------------------------------------------
+uniform 14 mm, 7 mm                       16.0   62.2   248.8    653    1306    155
+uniform 18 mm, 7 mm                       20.5   80.0   528.7    840    2160    174
+uniform 25 mm, 7 mm                       28.5  111.1  1416.5   1166    4166    202
+taper 25 -> 15 mm, 5 mm                   13.8   30.7   399.5    595    1788    109
+taper 25 -> 15 mm, 7 mm (Grifon-7inch)    19.4   84.1   559.3   1166    2504    179

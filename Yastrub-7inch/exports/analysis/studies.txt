@@ -1,0 +1,9 @@
+layout: deadcat, wheelbase: 304.6 mm, min prop tip gap: 29.6 mm
+
+arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
+-----------------------------------------------------------------------------------
+uniform 14 mm, 6 mm                       13.6   39.5   214.9    481    1123    124
+uniform 18 mm, 6 mm                       17.5   50.7   456.6    619    1856    139
+uniform 25 mm, 6 mm                       24.4   70.5  1223.4    859    3580    162
+taper 25 -> 15 mm, 5 mm                   13.8   30.9   402.6    597    1793    109
+taper 25 -> 15 mm, 6 mm (Yastrub-7inch)   16.6   53.4   483.1    859    2152    143
