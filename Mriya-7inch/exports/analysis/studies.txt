@@ -1,9 +1,0 @@
-layout: wide_x, wheelbase: 311.3 mm, min prop tip gap: 34.2 mm
-
-arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
------------------------------------------------------------------------------------
-uniform 14 mm, 6.5 mm                     15.2   46.2   214.4    549    1183    134
-uniform 18 mm, 6.5 mm                     19.5   59.4   455.6    706    1956    150
-uniform 26 mm, 6.5 mm                     28.2   85.8  1373.0   1020    4081    178
-taper 26 -> 15 mm, 5 mm                   14.5   29.3   398.5    604    1813    106
-taper 26 -> 15 mm, 6.5 mm (Mriya-7inch)   18.8   64.3   518.1   1020    2356    157

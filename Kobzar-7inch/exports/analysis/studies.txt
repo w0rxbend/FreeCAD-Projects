@@ -1,9 +1,0 @@
-layout: wide_x, wheelbase: 302.9 mm, min prop tip gap: 28.2 mm
-
-arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
------------------------------------------------------------------------------------
-uniform 14 mm, 6 mm                       13.5   41.0   223.2    487    1137    126
-uniform 18 mm, 6 mm                       17.3   52.7   474.4    627    1880    142
-uniform 25 mm, 6 mm                       24.0   73.2  1271.1    870    3626    165
-taper 25 -> 15 mm, 5 mm                   13.6   32.1   418.3    604    1816    112
-taper 25 -> 15 mm, 6 mm (Kobzar-7inch)    16.4   55.5   501.9    870    2179    146

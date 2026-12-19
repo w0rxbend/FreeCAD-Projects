@@ -1,9 +1,0 @@
-layout: true_x, wheelbase: 306.0 mm, min prop tip gap: 38.6 mm
-
-arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
------------------------------------------------------------------------------------
-uniform 14 mm, 7 mm                       16.0   62.2   248.8    653    1306    155
-uniform 18 mm, 7 mm                       20.5   80.0   528.7    840    2160    174
-uniform 26 mm, 7 mm                       29.6  115.5  1593.4   1213    4506    206
-taper 26 -> 15 mm, 5 mm                   14.1   31.6   429.5    619    1858    111
-taper 26 -> 15 mm, 7 mm (Vulkan-7inch)    19.7   86.6   601.2   1213    2602    181

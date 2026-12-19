@@ -1,9 +1,0 @@
-layout: stretched_x, wheelbase: 306.9 mm, min prop tip gap: 36.2 mm
-
-arm, clamp to motor                          g   k up  k side   F up  F side  f1 Hz
------------------------------------------------------------------------------------
-uniform 14 mm, 6 mm                       14.0   36.6   199.0    469    1094    119
-uniform 18 mm, 6 mm                       18.0   47.0   423.0    603    1809    134
-uniform 25 mm, 6 mm                       25.0   65.3  1133.3    838    3490    156
-taper 25 -> 14 mm, 5 mm                   13.7   28.1   344.8    582    1632    104
-taper 25 -> 14 mm, 6 mm (Komet-7inch)     16.4   48.6   413.7    838    1958    137
